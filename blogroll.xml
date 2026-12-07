@@ -533,6 +533,8 @@
         htmlUrl="http://www.fascinazione.info/" />
     </outline>
     <outline text="ita-discuss" title="ita-discuss">
+      <outline text="Ti spiego il dato" description="Ti spiego il dato"
+        xmlUrl="https://www.tispiegoildato.it/feed" htmlUrl="https://www.tispiegoildato.it" />
       <outline text="Fondazione Giacomo Feltrinelli" description="Fondazione Giacomo Feltrinelli"
         xmlUrl="https://fondazionefeltrinelli.it/feed/"
         htmlUrl="https://fondazionefeltrinelli.it/" />
