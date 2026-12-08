@@ -1,76 +1,156 @@
 eng-discuss:
     - blogName: The Guardian
-      title: '‘I have a responsibility to keep being a loudmouth’: Humza Yousaf on politics, regrets – and getting his family out of Gaza'
-      url: https://www.theguardian.com/politics/2026/dec/07/i-have-a-responsibility-to-keep-being-a-loudmouth-humza-yousaf-on-politics-regrets-and-getting-his-family-out-of-gaza
-      published: 2026-12-07T05:00:16Z
+      title: AI demand drives China trade surplus to record; FTSE 100 hits new all-time high – business live
+      url: https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates
+      published: 2026-12-08T09:14:26Z
     - blogName: The Guardian
-      title: Growing health inequalities in England cost £100bn a year, Marmot review finds
-      url: https://www.theguardian.com/society/2026/dec/07/health-inequalities-england-cost-marmot-review
-      published: 2026-12-07T05:00:16Z
+      title: In Rome’s Long Shadow by Jamie Gianoutsos review – the surprising afterlife of an empire
+      url: https://www.theguardian.com/books/2026/dec/08/in-romes-long-shadow-by-jamie-gianoutsos-review-the-surprising-afterlife-of-an-empire
+      published: 2026-12-08T09:00:55Z
     - blogName: The Guardian
-      title: Biggest UK employers warn of jobs market slowdown amid concerns over economy
-      url: https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy
-      published: 2026-12-07T05:00:16Z
+      title: Adults who have sex with under-16s face rape charge regardless of consent
+      url: https://www.theguardian.com/society/2026/dec/08/adults-sex-children-under-16s-rape-charge-consent
+      published: 2026-12-08T08:57:24Z
+    - blogName: theneedledrop
+      title: King Gizzard & The Lizard Wizard - Entropy ALBUM REVIEW
+      url: https://www.youtube.com/watch?v=JwWtJ2IIPFo
+      published: 2026-12-08T05:13:23Z
+    - blogName: techdirt
+      title: Alligator Festival Gets C&D From Trademark Bully That Makes Amphibious Vehicles
+      url: https://www.techdirt.com/2026/12/07/alligator-festival-gets-cd-from-trademark-bully-that-makes-amphibious-vehicles/
+      published: 2026-12-08T04:01:38Z
+    - blogName: The Atlantic
+      title: Trump Is Losing His Grip on MAGA Republicans
+      url: https://www.theatlantic.com/podcasts/2026/12/ra-future-of-maga/689697/?utm_source=feed
+      published: 2026-12-08T01:40:00Z
     - blogName: The Verge
-      title: Trump reportedly used TikTok settlement to fund DC arch and ballroom projects
-      url: https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover
-      published: 2026-12-07T01:05:21Z
+      title: Lego is beginning to ship 3D-printed parts, like this working clock gearbox
+      url: https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox
+      published: 2026-12-08T00:40:03Z
+    - blogName: phys.org
+      title: Black hole signal is real but not from the 'point of no return,' study suggests
+      url: https://phys.org/news/2026-12-black-hole-real.html
+      published: 2026-12-08T00:10:01Z
+    - blogName: Our World in Data - Data Insights
+      title: Two centuries ago, only 1 in 10 adults could read. Today, it’s almost 9 in 10
+      url: https://ourworldindata.org/data-insights/two-centuries-ago-only-1-in-10-adults-could-read-today-its-almost-9-in-10
+      published: 2026-12-08T00:00:00Z
+    - blogName: The Verge
+      title: 'Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true'
+      url: https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike
+      published: 2026-12-07T23:51:17Z
+    - blogName: The Verge
+      title: Here are the first photos from NASA’s new Roman Space Telescope
+      url: https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos
+      published: 2026-12-07T23:46:01Z
+    - blogName: phys.org
+      title: AI platform fills missing slices and sharpens 3D electron microscope images
+      url: https://phys.org/news/2026-12-ai-platform-slices-sharpens-3d.html
+      published: 2026-12-07T23:40:01Z
+    - blogName: techdirt
+      title: The Paramount-Warner Brothers Deal Could Usher In Another Age Of Lost Media
+      url: https://www.techdirt.com/2026/12/07/the-paramount-warner-brothers-deal-could-usher-in-another-age-of-lost-media/
+      published: 2026-12-07T23:20:35Z
+    - blogName: phys.org
+      title: NASA's DART mission created a huge crater on the asteroid Dimorphos
+      url: https://phys.org/news/2026-12-nasa-dart-mission-huge-crater.html
+      published: 2026-12-07T23:20:02Z
+    - blogName: The Atlantic
+      title: Chuck Schumer Heeds the Lessons of Joe Biden
+      url: https://www.theatlantic.com/newsletters/2026/12/chuck-schumer-retirement-lessons-joe-biden/689702/?utm_source=feed
+      published: 2026-12-07T23:12:00Z
+    - blogName: Nautilus
+      title: Did Galileo Secretly Invent a Four-Lens Telescope?
+      url: https://nautil.us/did-galileo-secretly-invent-a-four-lens-telescope-1287427/
+      published: 2026-12-07T23:00:00Z
+    - blogName: kottke.org
+      title: First Mind-Boggling Images From NASA’s Nancy Grace Roman Space Telescope
+      url: https://kottke.org/26/12/first-mind-boggling-images-from-nasas-nancy-grace-roman-space-telescope
+      published: 2026-12-07T22:20:00Z
+    - blogName: Nautilus
+      title: Check Out the First Stage of “Alpenglow” as Captured by an iPhone from Space
+      url: https://nautil.us/check-out-the-first-stage-of-alpenglow-as-captured-by-an-iphone-from-space-1287424/
+      published: 2026-12-07T22:00:00Z
+    - blogName: Scientific American
+      title: Speculation swirls around Chinese test of space-based weapon system
+      url: https://www.scientificamerican.com/article/speculation-swirls-around-chinese-test-of-space-based-weapon-system/
+      published: 2026-12-07T21:30:00Z
+    - blogName: The Atlantic
+      title: A Legendary Working-Class Hero
+      url: https://www.theatlantic.com/culture/2026/12/michael-caine-working-class-actor-death/689655/?utm_source=feed
+      published: 2026-12-07T21:15:16Z
+    - blogName: techdirt
+      title: 'USAID’s Actual Reaction To The GDI Pitch MAGA Media Keeps Hyping: ‘Meh’'
+      url: https://www.techdirt.com/2026/12/07/usaids-actual-reaction-to-the-gdi-pitch-maga-media-keeps-hyping-meh/
+      published: 2026-12-07T21:09:13Z
+    - blogName: Nautilus
+      title: First Impressions Aren’t Just about Body Language After All
+      url: https://nautil.us/first-impressions-arent-just-about-body-language-after-all-1287419/
+      published: 2026-12-07T21:00:00Z
+    - blogName: 404 Media
+      title: ‘War Thunder’ Forum, Famous for Leaking Government Secrets, Is Shutting Down
+      url: https://www.404media.co/war-thunder-shutting-down/
+      published: 2026-12-07T20:52:13Z
+    - blogName: Scientific American
+      title: First images from NASA’s Roman Space Telescope kick off new astronomical era
+      url: https://www.scientificamerican.com/article/first-images-from-nasas-roman-space-telescope-kick-off-new-astronomical-era/
+      published: 2026-12-07T20:45:00Z
+    - blogName: kottke.org
+      title: The 2026 Kottke Holiday Gift Guide
+      url: https://kottke.org/26/12/the-2026-kottke-holiday-gift-guide
+      published: 2026-12-07T20:23:00Z
+    - blogName: Internet Archive
+      title: Are Frankenstein and Dracula in the Public Domain?
+      url: https://blog.archive.org/2026/12/07/frankenstein-dracula-pd/
+      published: 2026-12-07T20:00:00Z
+    - blogName: kottke.org
+      title: Dune translated into Morse Code. “It should come in at...
+      url: https://kottke.org/26/12/0050112-dune-translated-into-mors
+      published: 2026-12-07T19:42:07Z
+    - blogName: Scientific American
+      title: Kelvin waves from the Super El Niño are about to push California’s sea levels even higher
+      url: https://www.scientificamerican.com/article/kelving-waves-from-the-super-el-nino-are-about-to-push-californias-sea-levels-even-higher/
+      published: 2026-12-07T18:08:00Z
+    - blogName: 404 Media
+      title: Do you hear what I hear?
+      url: https://www.404media.co/do-you-hear-what-i-hear/
+      published: 2026-12-07T16:17:48Z
+    - blogName: 404 Media
+      title: 'Podcast: Meta Grants More Freedom to Chatbots Than Sex Workers (with Vanniall)'
+      url: https://www.404media.co/podcast-meta-muse-vanniall/
+      published: 2026-12-07T16:08:32Z
+    - blogName: JSTOR Daily
+      title: When Argentina Recruited Nazi Scientists
+      url: https://daily.jstor.org/when-argentina-recruited-nazi-scientists/
+      published: 2026-12-07T14:51:34Z
+    - blogName: aeon
+      title: The roots weaver
+      url: https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving
+      published: 2026-12-07T11:01:00Z
+    - blogName: Rest of World
+      title: The Gulf is putting AI models to the test on local customs and language
+      url: https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
+      published: 2026-12-07T11:00:00Z
+    - blogName: aeon
+      title: Permission to belong
+      url: https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative
+      published: 2026-12-07T11:00:00Z
+    - blogName: Pluralistic
+      title: 'Pluralistic: Ben Hatke''s "Home/World" (07 Dec 2026)'
+      url: https://pluralistic.net/2026/12/07/phineas-fogged/
+      published: 2026-12-07T10:01:18Z
+    - blogName: ThePudding
+      title: An analysis of 52,109 letters to Santa
+      url: https://pudding.cool/2026/12/santa
+      published: 2026-12-07T05:00:00Z
+    - blogName: Our World in Data
+      title: AI leaders say they want transparency — here’s one metric they could start with
+      url: https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with
+      published: 2026-12-07T00:00:00Z
     - blogName: Kirsten Dirksen
       title: Other lives were expensive. Now she builds full-circle homestead solo
       url: https://www.youtube.com/watch?v=kaR8-BNA45k
       published: 2026-12-06T23:22:06Z
-    - blogName: phys.org
-      title: AI is writing police reports, but studies find it doesn't save time and can introduce errors even when reviewed
-      url: https://phys.org/news/2026-12-ai-police-doesnt-errors.html
-      published: 2026-12-06T20:30:02Z
-    - blogName: techdirt
-      title: Funniest/Most Insightful Comments Of The Week At Techdirt
-      url: https://www.techdirt.com/2026/12/06/funniest-most-insightful-comments-of-the-week-at-techdirt-237/
-      published: 2026-12-06T20:30:00Z
-    - blogName: The Atlantic
-      title: <em>SNL </em>Gets Why the Jensen Huang Scandal Is So Addictive
-      url: https://www.theatlantic.com/culture/2026/12/snl-jensen-huang-senate-cold-open/689691/?utm_source=feed
-      published: 2026-12-06T20:04:24Z
-    - blogName: The Verge
-      title: Apple could build an App Store for AI agents
-      url: https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
-      published: 2026-12-06T19:11:59Z
-    - blogName: The Verge
-      title: The uncredited father of the CD has died
-      url: https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died
-      published: 2026-12-06T18:25:27Z
-    - blogName: phys.org
-      title: Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies
-      url: https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html
-      published: 2026-12-06T17:20:01Z
-    - blogName: The Atlantic
-      title: The Bookstore
-      url: https://www.theatlantic.com/magazine/2027/01/michael-collier-bookstore/689419/?utm_source=feed
-      published: 2026-12-06T17:00:00Z
-    - blogName: phys.org
-      title: Gaia observes the movements of galaxies—millions of light-years away
-      url: https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html
-      published: 2026-12-06T16:20:01Z
-    - blogName: The Atlantic
-      title: A ‘Superbubble’ at the Heart of a Nebula
-      url: https://www.theatlantic.com/photography/2026/12/day-6-2026-space-telescope-advent-calendar-superbubble-heart-nebula/689629/?utm_source=feed
-      published: 2026-12-06T15:14:09Z
-    - blogName: Nautilus
-      title: 20 Years Ago, NASA Announced Strong Evidence of Water on Mars
-      url: https://nautil.us/20-years-ago-nasa-announced-strong-evidence-of-water-on-mars-1287391/
-      published: 2026-12-06T15:00:00Z
-    - blogName: Nautilus
-      title: Brains Keep Time with Thousands of Cellular Clocks
-      url: https://nautil.us/brains-keep-time-with-thousands-of-cellular-clocks-1287384/
-      published: 2026-12-06T13:00:00Z
-    - blogName: Scientific American
-      title: Neil the Seal is so chaotic that Australia has a 27-page contingency plan
-      url: https://www.scientificamerican.com/article/neil-the-seal-is-so-chaotic-that-australia-has-a-27-page-contingency-plan/
-      published: 2026-12-06T12:00:00Z
-    - blogName: 404 Media
-      title: This Animal Can Live Longer Than 1,000 Years, Scientists Discover
-      url: https://www.404media.co/this-animal-can-live-longer-than-1-000-years-scientists-discover/
-      published: 2026-12-06T04:41:24Z
     - blogName: Terence Tao
       title: More posts, letters, talks, petitions, resources
       url: https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/
@@ -79,34 +159,14 @@ eng-discuss:
       title: Ninajirachi - I Love My Computer, All My Friends Are Inside It ALBUM REVIEW
       url: https://www.youtube.com/watch?v=o7iieQ7wZEo
       published: 2026-12-05T22:18:59Z
-    - blogName: techdirt
-      title: 'This Week In Techdirt History: November 29th – December 5th'
-      url: https://www.techdirt.com/2026/12/05/this-week-in-techdirt-history-november-29th-december-5th/
-      published: 2026-12-05T20:00:00Z
     - blogName: bell?ncat
       title: 'Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges'
       url: https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/
       published: 2026-12-05T15:58:33Z
-    - blogName: Nautilus
-      title: Chemical Bonds Crucial for Life Discovered on the Asteroid Bennu
-      url: https://nautil.us/chemical-bonds-crucial-for-life-discovered-on-the-asteroid-bennu-1287381/
-      published: 2026-12-05T15:00:00Z
     - blogName: Pluralistic
       title: 'Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)'
       url: https://pluralistic.net/2026/12/05/thank-you-come-again/
       published: 2026-12-05T14:24:20Z
-    - blogName: Scientific American
-      title: Can science re-create the Hanukkah story without divine intervention? We asked a combustion expert
-      url: https://www.scientificamerican.com/article/can-science-re-create-the-hanukkah-story-without-divine-intervention-we-asked-a-combustion-expert/
-      published: 2026-12-05T12:00:00Z
-    - blogName: Scientific American
-      title: 'Math Puzzle: Herding cats'
-      url: https://www.scientificamerican.com/article/math-puzzle-herding-cats/
-      published: 2026-12-05T05:00:00Z
-    - blogName: techdirt
-      title: Trump Administration Appoints ‘MAHA Mom’ Acting Commissioner Of FDA
-      url: https://www.techdirt.com/2026/12/04/trump-administration-appoints-maha-mom-acting-commissioner-of-fda/
-      published: 2026-12-05T03:39:00Z
     - blogName: Our World in Data - Data Insights
       title: Five centuries of migration to and from the United Kingdom
       url: https://ourworldindata.org/data-insights/five-centuries-of-migration-to-and-from-the-united-kingdom
@@ -115,26 +175,10 @@ eng-discuss:
       title: "WORKOUT JAMS \U0001F3CB\U0001F3FB‍♂️"
       url: https://www.youtube.com/shorts/gdYxKLCq1HI
       published: 2026-12-04T22:54:27Z
-    - blogName: kottke.org
-      title: Try Turning It Off and On Again. “A fun and fact-filled...
-      url: https://kottke.org/26/12/0050107-try-turning-it-off-and-on
-      published: 2026-12-04T22:30:00Z
     - blogName: Terence Tao
       title: 'New SAIR competition: the Understanding challenge'
       url: https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/
       published: 2026-12-04T22:12:00Z
-    - blogName: kottke.org
-      title: Rescuing an Art Restoration Fail
-      url: https://kottke.org/26/12/rescuing-an-art-restoration-fail
-      published: 2026-12-04T21:29:00Z
-    - blogName: kottke.org
-      title: “How many brilliant musicians have never recorded an...
-      url: https://kottke.org/26/12/0050090-how-many-brilliant-musici
-      published: 2026-12-04T19:51:00Z
-    - blogName: 404 Media
-      title: 'Behind the Blog: You Can Hear Everything'
-      url: https://www.404media.co/behind-the-blog-you-can-hear-everything/
-      published: 2026-12-04T16:29:13Z
     - blogName: The Paris Review
       title: 'You Monsters Named Hans: Our Favorite Passages from December Books'
       url: https://www.theparisreview.org/blog/2026/12/04/bookmarks-december-new-releases/
@@ -143,10 +187,6 @@ eng-discuss:
       title: How to Evaluate Online Sources with Lateral Reading
       url: https://daily.jstor.org/how-to-evaluate-online-sources-with-lateral-reading/
       published: 2026-12-04T14:32:00Z
-    - blogName: 404 Media
-      title: The U.S. Government Wants to Mine the Moon and Make $300 Billion
-      url: https://www.404media.co/the-u-s-government-wants-to-mine-the-moon-and-make-300-billion/
-      published: 2026-12-04T13:57:52Z
     - blogName: Pluralistic
       title: 'Pluralistic: Regulating, fast and slow (04 Dec 2026)'
       url: https://pluralistic.net/2026/12/04/quick-fixes/
@@ -167,34 +207,14 @@ eng-discuss:
       title: The Curious World of Winter Holidays
       url: https://daily.jstor.org/editors-picks-winter-holidays/
       published: 2026-12-03T14:45:00Z
-    - blogName: Pluralistic
-      title: 'Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)'
-      url: https://pluralistic.net/2026/12/03/eating-the-elephant/
-      published: 2026-12-03T12:00:59Z
-    - blogName: aeon
-      title: A people’s history of cement
-      url: https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown
-      published: 2026-12-03T11:01:00Z
     - blogName: Rest of World
       title: The myth of the shutdown-proof satellite network
       url: https://restofworld.org/2026/satellite-internet-starlink-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
       published: 2026-12-03T11:00:00Z
-    - blogName: aeon
-      title: Should women be kings?
-      url: https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well
-      published: 2026-12-03T11:00:00Z
-    - blogName: theneedledrop
-      title: Artificial Brain - Antillia ALBUM REVIEW
-      url: https://www.youtube.com/watch?v=PgsdkXZo8c8
-      published: 2026-12-03T04:32:32Z
     - blogName: Our World in Data - Data Insights
       title: The ozone hole over Antarctica grew rapidly in the 1980s, but stopped growing in the late 1990s
       url: https://ourworldindata.org/data-insights/the-ozone-hole-over-antarctica-grew-rapidly-in-the-1980s-but-stopped-growing-in-the-late-1990s
       published: 2026-12-03T00:00:00Z
-    - blogName: JSTOR Daily
-      title: Why American Schools Always Look Like Something Else
-      url: https://daily.jstor.org/why-american-schools-always-look-like-something-else/
-      published: 2026-12-02T14:55:00Z
     - blogName: The Paris Review
       title: 'To God: Esther Yi’s Only Interview'
       url: https://www.theparisreview.org/blog/2026/12/02/esther-yi-to-god-collection-fiction-interview/
@@ -224,18 +244,10 @@ eng-discuss:
       title: Petition to Unionize
       url: https://blog.archive.org/2026/11/30/petition-to-unionize/
       published: 2026-12-01T02:07:11Z
-    - blogName: Our World in Data - Data Insights
-      title: British women are having fewer children in their twenties, more in their thirties
-      url: https://ourworldindata.org/data-insights/british-women-are-having-fewer-children-in-their-twenties-more-in-their-thirties
-      published: 2026-12-01T00:00:00Z
     - blogName: The Paris Review
       title: 'Awfully Glam: Elizabeth Jane Howard and the Cazalet Chronicles'
       url: https://www.theparisreview.org/blog/2026/11/30/cazalet-chronicles-elizabeth-jane-howard-jia-tolentino/
       published: 2026-11-30T14:30:03Z
-    - blogName: Rest of World
-      title: As U.S.-China tensions rise, Silicon Valley gathers around the mahjong table
-      url: https://restofworld.org/2026/mahjong-san-fancisco-tech-chinese-culture/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
-      published: 2026-11-30T11:00:00Z
     - blogName: Our World in Data
       title: We’re hiring a Communications and Editorial Officer
       url: https://ourworldindata.org/were-hiring-a-communications-and-editorial-officer
@@ -243,10 +255,6 @@ eng-discuss:
     - blogName: asterisk
       title: In Search of the Universal Language
       url: https://asteriskmag.com/issues/16/in-search-of-the-universal-language
-      published: 2026-11-30T00:00:00Z
-    - blogName: Our World in Data
-      title: Egg production kills more animals than beef, pork, and lamb combined
-      url: https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined
       published: 2026-11-30T00:00:00Z
     - blogName: Kirsten Dirksen
       title: 17 years growing Dr. Seuss solar home. He still sees something new every day
@@ -282,10 +290,6 @@ eng-discuss:
         “What Has He Done to Deserve This?”: American Anti-Metric Cartoon from 1917
       url: https://publicdomainreview.org/collection/anti-metric-cartoon
       published: 2026-11-24T15:34:00Z
-    - blogName: Internet Archive
-      title: How a Public Radio Project Turned the Public Domain Into a Creative Playground
-      url: https://blog.archive.org/2026/11/24/public-song-project/
-      published: 2026-11-24T14:00:00Z
     - blogName: Scope of Work
       title: An Almost-Divorced Dad's Holiday Gift Guide
       url: https://www.scopeofwork.net/an-almost-divorced-dads-holiday-gift-guide/
@@ -322,11 +326,119 @@ eng-discuss:
       title: AI and climate modeling update
       url: https://www.realclimate.org/index.php/archives/2026/11/ai-and-climate-modeling-update/?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-climate-modeling-update
       published: 2026-11-08T19:42:41Z
-    - blogName: Branko Milanovic
-      title: Multipolarity, neutrality and peace
-      url: https://branko2f7.substack.com/p/multipolarity-neutrality-and-peace
-      published: 2026-11-07T22:18:56Z
 indiemedia:
+    - blogName: Il Post
+      title: Una donna è evasa da un carcere in Belgio fingendosi sua figlia 15enne
+      url: https://www.ilpost.it/2026/12/08/evasione-belgio-jessica-lancini-condannata-omicidio/
+      published: 2026-12-08T09:15:52Z
+    - blogName: Il Post
+      title: Le auto elettriche e ibride possono sempre entrare nelle ZTL
+      url: https://www.ilpost.it/2026/12/08/auto-ibride-elettriche-ztl/
+      published: 2026-12-08T09:09:53Z
+    - blogName: Osservatorio Repressione
+      title: Contro l’autoritarismo che avanza un’alternativa di società
+      url: https://www.osservatoriorepressione.info/contro-lautoritarismo-che-avanza-unalternativa-di-societa/
+      published: 2026-12-08T08:33:36Z
+    - blogName: Il Post
+      title: 3. Ma siete ancora cool?
+      url: https://www.ilpost.it/episodes/3-ma-siete-ancora-cool/
+      published: 2026-12-08T08:00:13Z
+    - blogName: GlobalProject
+      title: 'Sherbooks Trento 2026. Al passo della libertà: educazione zapatista'
+      url: https://globalproject.info/2026/12/sherbooks-trento-2026-al-passo-della-liberta-educazione-zapatista
+      published: 2026-12-08T08:00:00Z
+    - blogName: GlobalProject
+      title: Le relazioni marocchino-spagnole alla luce della vittoria della destra in Spagna
+      url: https://globalproject.info/2026/12/le-relazioni-marocchino-spagnole-alla-luce-della-vittoria-della-destra-in-spagna
+      published: 2026-12-08T08:00:00Z
+    - blogName: Jacobin Italia
+      title: Quello che resta di Freda
+      url: https://jacobinitalia.it/quello-che-resta-di-freda/
+      published: 2026-12-08T07:49:42Z
+    - blogName: ValigiaBlu
+      title: 'Guerra ibrida russa: l’Europa smetta di contare i danni e cominci a rispondere'
+      url: https://www.valigiablu.it/guerra-ibrida-russia-europa-risposta-nato/
+      published: 2026-12-08T07:48:17Z
+    - blogName: CrimethInc.
+      title: 'Let''s Go Crazy: Remembering the Northside Rebellion : How Trump’s Fortunes Turned in Minneapolis on the Night of January 14, 2026'
+      url: https://crimethinc.com/2026/12/08/lets-go-crazy-remembering-the-northside-rebellion-how-trumps-fortunes-turned-in-minneapolis-on-the-night-of-january-14-2026
+      published: 2026-12-08T00:11:50Z
+    - blogName: Osservatorio Repressione
+      title: 8 dicembre 2005 – La “presa” di Venaus
+      url: https://www.osservatoriorepressione.info/8-dicembre-2005-venaus/
+      published: 2026-12-07T23:01:42Z
+    - blogName: Altreconomia
+      title: Quando l’oro verde vale più della droga. Tra i confinati della Sierra Tarahumara
+      url: https://altreconomia.it/quando-loro-verde-vale-piu-della-droga-tra-i-confinati-della-sierra-tarahumara/
+      published: 2026-12-07T23:01:37Z
+    - blogName: Altreconomia
+      title: “Figli della foresta”. Il fumetto che recupera una storia vera di colonialismo, razzismo e rimozione
+      url: https://altreconomia.it/figli-della-foresta-il-fumetto-che-recupera-una-storia-vera-di-colonialismo-razzismo-e-rimozione/
+      published: 2026-12-07T23:01:15Z
+    - blogName: Radio Onda Rossa
+      title: '[entropia massima] Emergenza 0 - Le radici dell''acqua'
+      url: https://www.ondarossa.info/newstrasmissioni/entropia-massima/2026/12/emergenza-0-radici-dellacqua
+      published: 2026-12-07T19:42:20Z
+    - blogName: Fascinazione
+      title: In proud and glory di Franco Giorgio Freda, il nazifascista/ I ed.
+      url: http://www.fascinazione.info/2026/12/in-proud-and-glory-di-franco-giorgio.html
+      published: 2026-12-07T18:38:55.755Z
+    - blogName: InfoAut
+      title: '12 dicembre: di nuovo in piazza!'
+      url: https://infoaut.org/bisogni/12-dicembre-di-nuovo-in-piazza/
+      published: 2026-12-07T18:34:45Z
+    - blogName: Radio Onda Rossa
+      title: '[Impatto - voci contro le nocività] Inquinamento a ogni quota: dall''inceneritore ai datacenter spaziali'
+      url: https://www.ondarossa.info/newstrasmissioni/impatto-voci-contro-nocivita/2026/12/inquinamento-ogni-quota
+      published: 2026-12-07T17:09:08Z
+    - blogName: Sbilanciamoci
+      title: Spagna, elezioni, casa e consenso
+      url: https://sbilanciamoci.info/spagna-elezioni-casa-e-consenso/
+      published: 2026-12-07T16:15:31Z
+    - blogName: Fascinazione
+      title: In morte di Franco "Giorgio" Freda. Un incendiario nella torre d'avorio
+      url: http://www.fascinazione.info/2020/02/11-febbraio-1941-viene-al-mondo-franco.html
+      published: 2026-12-07T15:57:00Z
+    - blogName: Forte Prenestino
+      title: LIME & GINGER DJ SET
+      url: https://forteprenestino.net/attivita/sala-da-the/3749-lime-ginger-dj-set
+      published: 2026-12-07T15:50:26Z
+    - blogName: InfoAut
+      title: '“Vogliono levarci la terra da sotto i piedi”: un aggiornamento dalle Terre di  Val di Cornia. '
+      url: https://infoaut.org/confluenza/vogliono-levarci-la-terra-da-sotto-i-piedi-un-aggiornamento-dalle-terre-di-val-di-cornia/
+      published: 2026-12-07T13:21:24Z
+    - blogName: InfoAut
+      title: “Soldi per vivere, non per la guerra!” Corteo del sindacato Multi a Pisa
+      url: https://infoaut.org/bisogni/soldi-per-vivere-non-per-la-guerra-corteo-del-sindacato-multi-a-pisa/
+      published: 2026-12-07T11:47:13Z
+    - blogName: Sbilanciamoci
+      title: Mamilla, il cimitero che non c’è più e la rimozione della storia
+      url: https://sbilanciamoci.info/mamilla-il-cimitero-che-non-ce-piu-e-la-rimozione-della-storia/
+      published: 2026-12-07T11:07:02Z
+    - blogName: Radio Onda Rossa
+      title: '[Spazio comunicazioni] Spazio comunicazioni del 7 dicembre 2026'
+      url: https://www.ondarossa.info/newstrasmissioni/spazio-comunicazioni/2026/12/spazio-comunicazioni-del-7
+      published: 2026-12-07T10:06:07Z
+    - blogName: DINAMOpress
+      title: Cacciati a sorpresa dalle loro case. A Roma succede anche questo!
+      url: https://www.dinamopress.it/news/cacciati-a-sorpresa-dalle-loro-case-a-roma-succede-anche-questo/?utm_source=rss&utm_medium=rss&utm_campaign=cacciati-a-sorpresa-dalle-loro-case-a-roma-succede-anche-questo
+      published: 2026-12-07T09:33:39Z
+    - blogName: DINAMOpress
+      title: '«La salute come diritto costituzionale universale è in pericolo»: intervista a Chiara Giorgi'
+      url: https://www.dinamopress.it/news/la-salute-come-diritto-costituzionale-universale-e-in-pericolo-intervista-a-chiara-giorgi/?utm_source=rss&utm_medium=rss&utm_campaign=la-salute-come-diritto-costituzionale-universale-e-in-pericolo-intervista-a-chiara-giorgi
+      published: 2026-12-07T09:26:59Z
+    - blogName: Jacobin Italia
+      title: Cop vuote, piazze piene
+      url: https://jacobinitalia.it/cop-vuote-piazze-piene/
+      published: 2026-12-07T09:25:27Z
+    - blogName: Osservatorio Repressione
+      title: 'Nordio, Beethoven e le carceri che esplodono: le priorità sbagliate della giustizia'
+      url: https://www.osservatoriorepressione.info/nordio-beethoven-e-le-carceri-che-esplodono-le-priorita-sbagliate-della-giustizia/
+      published: 2026-12-07T09:18:43Z
+    - blogName: GlobalProject
+      title: 'Ancora impunità nel caso Ayotzinapa: prosciolto l’ex governatore del Guerrero Ángel Aguirre'
+      url: https://globalproject.info/2026/12/ancora-impunita-nel-caso-ayotzinapa-prosciolto-lex-governatore-del-guerrero-angel-aguirre
+      published: 2026-12-07T08:35:00Z
     - blogName: IrpiMedia
       title: 'Come funzionano i “falsi aiuti”: fondi per lo sviluppo spesi per fermare i migranti'
       url: https://www.irpimedia.eu/falsi-aiuti-fondi-per-lo-sviluppo-spesi-per-fermare-i-migranti/
@@ -335,34 +447,6 @@ indiemedia:
       title: I limiti e i non detti dell’applaudito “Manifesto di Parigi contro l’oligarchia internazionale”
       url: https://altreconomia.it/i-limiti-e-i-non-detti-dellapplaudito-manifesto-di-parigi-contro-loligarchia-internazionale/
       published: 2026-12-06T23:01:58Z
-    - blogName: Osservatorio Repressione
-      title: Milano 7 dicembre 1976 – I circoli del proletariato giovanile impediscono la Prima della Scala
-      url: https://www.osservatoriorepressione.info/7-dicembre-1976-milano/
-      published: 2026-12-06T23:01:41Z
-    - blogName: Altreconomia
-      title: Rileggendo Henry Mintzberg sulla “responsabilità” delle grandi imprese
-      url: https://altreconomia.it/rileggendo-henry-mintzberg-sulla-responsabilita-delle-grandi-imprese/
-      published: 2026-12-06T23:01:16Z
-    - blogName: Altreconomia
-      title: Sull’isola di Lesbo, in Grecia, le persone in movimento sono sempre più sole
-      url: https://altreconomia.it/sullisola-di-lesbo-in-grecia-le-persone-in-movimento-sono-sempre-piu-sole/
-      published: 2026-12-06T23:01:02Z
-    - blogName: Il Post
-      title: Il jet militare caduto nello stretto di Hormuz era stato preso di mira per sbaglio da un altro aereo statunitense
-      url: https://www.ilpost.it/2026/12/06/jet-militare-caduto-stretto-di-hormuz-fuoco-amico/
-      published: 2026-12-06T21:32:40Z
-    - blogName: Radio Onda Rossa
-      title: '[Le Dita nella Presa] Cambiare tutto... per non cifrare niente'
-      url: https://www.ondarossa.info/newstrasmissioni/dita-nella-presa/2026/12/cambiare-tutto-non-cifrare-niente
-      published: 2026-12-06T20:00:00Z
-    - blogName: Il Post
-      title: In Israele Gadi Eisenkot ha infine formato una coalizione per governare
-      url: https://www.ilpost.it/2026/12/06/gadi-eisenkot-governo-israele/
-      published: 2026-12-06T19:49:12Z
-    - blogName: Il Post
-      title: Giovanni Floris dirigerà il TG La7 al posto di Enrico Mentana
-      url: https://www.ilpost.it/2026/12/06/giovanni-floris-direttore-tg-la-7/
-      published: 2026-12-06T19:30:33Z
     - blogName: MilanoInMovimento
       title: 7 dicembre 1976, l’assalto alla Prima della Scala
       url: https://milanoinmovimento.com/milano/7-dicembre-1976-lassalto-alla-prima-della-scala
@@ -375,34 +459,14 @@ indiemedia:
       title: Non potete fermare il vento… 14 misure cautelari per il corteo cittadino della Torino partigiana contro lo sgombero di Askatasuna
       url: https://milanoinmovimento.com/italia/non-potete-fermare-il-vento-14-misure-cautelari-per-il-corteo-cittadino-della-torino-partigiana-contro-lo-sgombero-di-askatasuna
       published: 2026-12-06T10:42:28Z
-    - blogName: Radio Onda Rossa
-      title: '[Greve] Guardie e amici delle guardie'
-      url: https://www.ondarossa.info/newstrasmissioni/greve/2026/11/guardie-e-amici-guardie
-      published: 2026-12-06T10:00:00Z
     - blogName: ValigiaBlu
       title: 'Dalla maschiosfera al voto per le estreme destre: come odio e rancore diventano consenso politico contro i diritti delle donne'
       url: https://www.valigiablu.it/maschiosfera-politica-contro-diritti-donne/
       published: 2026-12-06T09:07:08Z
-    - blogName: Osservatorio Repressione
-      title: 'Rapporto Censis 2026: il fallimento delle politiche neoliberiste'
-      url: https://www.osservatoriorepressione.info/rapporto-censis-2026-il-fallimento-delle-politiche-neoliberiste/
-      published: 2026-12-06T08:23:27Z
-    - blogName: Osservatorio Repressione
-      title: Torture al carcere di Bancali
-      url: https://www.osservatoriorepressione.info/torture-al-carcere-di-bancali/
-      published: 2026-12-06T08:10:32Z
-    - blogName: Radio Onda Rossa
-      title: '[Rotation] rotation'
-      url: https://www.ondarossa.info/newstrasmissioni/rotation/2026/12/rotation
-      published: 2026-12-05T22:00:00Z
     - blogName: Jacobin Italia
       title: Michael Caine, un «conservatore di sinistra»
       url: https://jacobinitalia.it/michael-caine-un-conservatore-di-sinistra/
       published: 2026-12-05T08:30:32Z
-    - blogName: ValigiaBlu
-      title: 'La falsa notizia russa su Kaliningrad: cosa c’è dietro l’accusa a Francia e Regno Unito di voler allargare la guerra'
-      url: https://www.valigiablu.it/kaliningrad-falsa-telefonata-propaganda-russia/
-      published: 2026-12-05T04:38:00Z
     - blogName: Grande come una città
       title: Roma a costo zero. Alla scoperta della città eterna con Umberto Livadiotti
       url: https://grandecomeunacitta.org/incontri/roma-a-costo-zero-alla-scoperta-della-citta-eterna-con-umberto-livadiotti/
@@ -419,90 +483,26 @@ indiemedia:
       title: 'Guerra, migrazioni, internazionalismo: l’attualità di Giuseppe Di Vittorio. Intervista con Michele Colucci'
       url: https://www.dinamopress.it/news/guerra-migrazioni-internazionalismo-lattualita-di-giuseppe-di-vittorio-intervista-con-michele-colucci/?utm_source=rss&utm_medium=rss&utm_campaign=guerra-migrazioni-internazionalismo-lattualita-di-giuseppe-di-vittorio-intervista-con-michele-colucci
       published: 2026-12-04T13:50:55Z
-    - blogName: InfoAut
-      title: 'Usa: impennata di deportazioni e arresti ICE post midterm'
-      url: https://infoaut.org/conflitti-globali/usa-impennata-di-deportazioni-e-arresti-ice-post-midterm/
-      published: 2026-12-04T13:17:53Z
-    - blogName: DINAMOpress
-      title: Torino film festival 2/ Les Rayons et les ombres
-      url: https://www.dinamopress.it/news/torino-film-festival-2-les-rayons-et-les-ombres/?utm_source=rss&utm_medium=rss&utm_campaign=torino-film-festival-2-les-rayons-et-les-ombres
-      published: 2026-12-04T12:05:18Z
     - blogName: Forte Prenestino
       title: IMMAGINARIA FORTE!
       url: https://forteprenestino.net/attivita/3748-immaginaria-forte-3
       published: 2026-12-04T11:41:19Z
-    - blogName: DINAMOpress
-      title: 'Svezia: tradimenti e autolesionismo capovolgono il risultato elettorale'
-      url: https://www.dinamopress.it/news/svezia-tradimenti-e-autolesionismo-capovolgono-il-risultato-elettorale/?utm_source=rss&utm_medium=rss&utm_campaign=svezia-tradimenti-e-autolesionismo-capovolgono-il-risultato-elettorale
-      published: 2026-12-04T11:16:06Z
-    - blogName: Jacobin Italia
-      title: Ripensare Sergio Garavini
-      url: https://jacobinitalia.it/ripensare-sergio-garavini/
-      published: 2026-12-04T09:59:57Z
     - blogName: Forte Prenestino
       title: SOTTERRANEA
       url: https://forteprenestino.net/attivita/3747-sotteranea
       published: 2026-12-04T09:50:26Z
-    - blogName: InfoAut
-      title: Non potete fermare il vento.. 14 misure cautelari per il corteo cittadino della Torino partigiana contro lo sgombero di Askatasuna 
-      url: https://infoaut.org/divise-e-potere/non-potete-fermare-il-vento-14-misure-cautelari-per-il-corteo-cittadino-della-torino-partigiana-contro-lo-sgombero-di-askatasuna/
-      published: 2026-12-04T09:48:17Z
-    - blogName: Forte Prenestino
-      title: UNA STORIA PROLETARIA
-      url: https://forteprenestino.net/6-cinema/3746-una-storia-proletaria
-      published: 2026-12-04T09:27:02Z
-    - blogName: GlobalProject
-      title: 'Carsica, Ep. 1: Il fascismo della fine del mondo. Naomi Klein e Astra Taylor contro le politiche dell’apocalisse'
-      url: https://globalproject.info/2026/12/carsica-ep-1-il-fascismo-della-fine-del-mondo-naomi-klein-e-astra-taylor-contro-le-politiche-dellapocalisse
-      published: 2026-12-04T09:00:00Z
-    - blogName: GlobalProject
-      title: «Obbligo di referto», venticinque anni dopo Genova
-      url: https://globalproject.info/2026/12/obbligo-di-referto-venticinque-anni-dopo-genova
-      published: 2026-12-04T07:00:00Z
-    - blogName: GlobalProject
-      title: L’EZLN in viaggio per abbracciare le madri cercatrici
-      url: https://globalproject.info/2026/12/lezln-in-viaggio-per-abbracciare-le-madri-cercatrici
-      published: 2026-12-04T07:00:00Z
     - blogName: IrpiMedia
       title: Online 55mila password di forze dell’ordine e ministeri, anche la Pec del caso Revolut
       url: https://www.irpimedia.eu/online-55mila-password-di-forze-dell-ordine-e-ministeri-caso-revolut/
       published: 2026-12-04T04:00:00Z
-    - blogName: Jacobin Italia
-      title: «Chi resiste non è solo»
-      url: https://jacobinitalia.it/chi-resiste-non-e-solo/
-      published: 2026-12-03T15:17:26Z
-    - blogName: InfoAut
-      title: 'Manifestazione nazionale per la sanità: sabato 5 dicembre a Roma'
-      url: https://infoaut.org/bisogni/manifestazione-nazionale-per-la-sanita-sabato-5-dicembre-a-roma/
-      published: 2026-12-03T14:10:22Z
-    - blogName: Internazionale
-      title: La Russia colpisce i civili ucraini e divide la Nato
-      url: https://www.internazionale.it/opinione/pierre-haski/2026/12/03/russia-attacchi-kiev
-      published: 2026-12-03T09:53:29Z
-    - blogName: Sbilanciamoci
-      title: 'Il manifesto di Parigi: Contro l’oligarchia internazionale'
-      url: https://sbilanciamoci.info/il-manifesto-di-parigi-contro-loligarchia-internazionale/
-      published: 2026-12-03T09:10:21Z
-    - blogName: Internazionale
-      title: I rapporti altalenanti tra Italia e Ucraina
-      url: https://www.internazionale.it/magazine/elisa-britzelmeier/2026/12/03/i-rapporti-altalenanti-tra-italia-e-ucraina
-      published: 2026-12-03T04:23:01Z
     - blogName: CrimethInc.
       title: 'Fighting the Ongoing ICE Surge in Central California : La Lucha Continúa'
       url: https://crimethinc.com/2026/12/03/fighting-the-ice-surge-in-central-valley-california
       published: 2026-12-03T03:54:17Z
-    - blogName: Sbilanciamoci
-      title: 'Controfinanziaria 2027: la manovra peggiore in ventisette anni'
-      url: https://sbilanciamoci.info/controfinanziaria-2027-la-manovra-peggiore-in-ventisette-anni/
-      published: 2026-12-02T15:14:55Z
     - blogName: CrimethInc.
       title: 'Recipes for Disaster: Banner Drops'
       url: https://crimethinc.com/2026/12/02/recipes-for-disaster-banner-drops
       published: 2026-12-02T12:15:47Z
-    - blogName: Internazionale
-      title: Kim Jong-un va in Cina ma guarda a Donald Trump
-      url: https://www.internazionale.it/opinione/pierre-haski/2026/12/02/kim-jong-cina-trump
-      published: 2026-12-02T09:42:45Z
     - blogName: IrpiMedia
       title: 'Droni a lungo-raggio: come le scelte di Trump hanno cambiato la guerra in profondità'
       url: https://www.irpimedia.eu/ucraina-droni-lungo-raggio-contro-russia-trump/
@@ -543,10 +543,6 @@ indiemedia:
       title: Pino Rauti e la mostra turbo fascista
       url: https://sedestra.substack.com/p/pino-rauti-e-la-mostra-turbo-fascista
       published: 2026-11-22T09:24:32Z
-    - blogName: CrimethInc.
-      title: '¡A la Huelga!: A Full Report on Spain’s General Strike from Vallekas, Madrid, and Barcelona'
-      url: https://crimethinc.com/2026/11/20/a-la-huelga-a-full-report-on-spains-general-strike-from-vallekas-madrid-and-barcelona
-      published: 2026-11-20T16:08:41Z
     - blogName: S'è Destra
       title: Abascal va in tv ma non ride nessuno
       url: https://sedestra.substack.com/p/abascal-va-in-tv-ma-non-ride-nessuno
@@ -563,15 +559,131 @@ indiemedia:
       title: La destra dopo Trump sarà peggio della destra di Trump
       url: https://complotti.substack.com/p/guerra-civile-maga-trump-midterm
       published: 2026-11-12T09:03:48Z
-    - blogName: COMPLOTTI!
-      title: Dentro il surreale mondo dei trumpiani d’Italia
-      url: https://complotti.substack.com/p/italiani-con-trump-raduno-ferrara
-      published: 2026-11-08T08:02:17Z
-    - blogName: Romattiva
-      title: RomaMuffin2026@Acrobax 7/11
-      url: https://www.romattiva.org/romamuffin2026acrobax-7-11/
-      published: 2026-11-07T15:54:54Z
 ita-discuss:
+    - blogName: Paolo Nori
+      title: La sedia
+      url: https://www.paolonori.it/la-sedia-4/
+      published: 2026-12-08T09:13:25Z
+    - blogName: The Submarine
+      title: In Europa non si può più dire niente
+      url: https://www.thesubmarine.it/2026/12/08/in-europa-non-si-puo-piu-dire-niente/
+      published: 2026-12-08T08:57:37Z
+    - blogName: Le parole e le cose
+      title: Si dice “Deleuze” non “Delusə”. Come la pop-filosofia ci sta salvando la vita
+      url: https://www.leparoleelecose.it/si-dice-deleuze-non-deluse/
+      published: 2026-12-08T08:23:54Z
+    - blogName: Internazionale
+      title: Hezbollah ha avviato una pericolosa prova di forza
+      url: https://www.internazionale.it/opinione/pierre-haski/2026/12/08/libano-hezbollah-prova-di-forza
+      published: 2026-12-08T07:20:41Z
+    - blogName: Il Tascabile
+      title: 'Il toyotismo: agli albori del semiocapitale'
+      url: https://www.iltascabile.com/societa/toyotismo-albori-semiocapitale/
+      published: 2026-12-08T07:08:09Z
+    - blogName: Nazione Indiana
+      title: 'Cromosoma tetracentrico : racconto inedito'
+      url: https://www.nazioneindiana.com/2026/12/08/stefania-nirelli/
+      published: 2026-12-08T06:23:48Z
+    - blogName: La Letteratura e Noi
+      title: 'Il convegno di LN ’26: le relazioni/3. Né eroi né martiri. La guerra raccontata dalle donne, dai nemici e dai civili'
+      url: https://laletteraturaenoi.it/2026/12/08/il-convegno-di-ln-26-le-relazioni-3-ne-eroi-ne-martiri-la-guerra-raccontata-dalle-donne-dai-nemici-e-dai-civili/
+      published: 2026-12-08T06:00:00Z
+    - blogName: Internazionale
+      title: “Mi ha dato la vita che mio padre stava perdendo”
+      url: https://www.internazionale.it/notizie/lorraine-de-foucher/2026/12/08/mi-ha-dato-la-vita-che-mio-padre-stava-perdendo
+      published: 2026-12-08T04:47:01Z
+    - blogName: Internazionale
+      title: Gadi Eisenkot riuscirà a ottenere la fiducia in Israele?
+      url: https://www.internazionale.it/notizie/simon-dunaway/2026/12/08/gadi-eisenkot-governo-israele
+      published: 2026-12-08T04:44:01Z
+    - blogName: Snaporaz
+      title: Non si può essere felici da soli. Intervista sul dono a Stefano Zamagni
+      url: https://www.snaporaz.online/non-si-puo-essere-felici-da-soli-intervista-sul-dono-a-stefano-zamagni/
+      published: 2026-12-07T23:09:09Z
+    - blogName: Fata Morgana Web
+      title: De slopaganda perfidia
+      url: https://www.fatamorganaweb.it/parola-2026-oxford-dictionary/
+      published: 2026-12-07T21:57:21Z
+    - blogName: Fata Morgana Web
+      title: Tragedia greca e traumi contemporanei
+      url: https://www.fatamorganaweb.it/the-oedipus-project-di-bryan-doerries-e-theater-of-war-productions/
+      published: 2026-12-07T21:57:11Z
+    - blogName: Stefano Quintarelli
+      title: Giorgetti, «Nuvole nere sull’economia, l’Italia è una barca nella tempesta. Ma è salda»
+      url: https://blog.quintarelli.it/2026/12/giorgetti-nuvole-nere-sulleconomia-litalia-e-una-barca-nella-tempesta-ma-e-salda/
+      published: 2026-12-07T21:20:25Z
+    - blogName: Carmilla Online
+      title: L’economia politica del software
+      url: https://www.carmillaonline.com/2026/12/07/leconomia-politica-del-software/
+      published: 2026-12-07T21:00:06Z
+    - blogName: Fata Morgana Web
+      title: Era questo il tuo destino
+      url: https://www.fatamorganaweb.it/peccato-sgualdrina-ford/
+      published: 2026-12-07T15:53:24Z
+    - blogName: L'Indiscreto
+      title: 'Grand Theft Code: il mondo prima di capirlo'
+      url: https://www.indiscreto.org/grand-theft-code-il-mondo-prima-di-capirlo/
+      published: 2026-12-07T11:40:50Z
+    - blogName: Effimera
+      title: 'De Gennaro e lo Stato in prospettiva storica: patologia o fisiologia del potere? – di Elio Catania'
+      url: http://effimera.org/de-gennaro-e-lo-stato-in-prospettiva-storica-patologia-o-fisiologia-del-potere-di-elio-catania/
+      published: 2026-12-07T10:59:28Z
+    - blogName: Stefano Quintarelli
+      title: Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls – WSJ
+      url: https://blog.quintarelli.it/2026/12/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-wsj/
+      published: 2026-12-07T10:32:15Z
+    - blogName: Leonardo Tondelli
+      title: '"Sembri diverso", "Beh non abbastanza" (TRTR, 5-8)'
+      url: http://leonardo.blogspot.com/2026/12/sembri-diverso-beh-non-abbastanza-trtr.html
+      published: 2026-12-07T10:00:30.977Z
+    - blogName: The Submarine
+      title: Cambierà qualcosa senza Netanyahu al governo in Israele?
+      url: https://www.thesubmarine.it/2026/12/07/cambiera-qualcosa-senza-netanyahu-al-governo-in-israele/
+      published: 2026-12-07T09:51:48Z
+    - blogName: Link. Idee per la tv
+      title: Come si diventa James Bond
+      url: https://www.linkideeperlatv.it/come-si-diventa-james-bond/
+      published: 2026-12-07T09:30:00Z
+    - blogName: Lipperatura
+      title: 'SE GUARDO MEGLIO VOGLIO VEDERTI: SULL’EDITORIA, ANCORA'
+      url: https://www.lipperatura.it/se-guardo-meglio-voglio-vederti-sulleditoria-ancora/
+      published: 2026-12-07T09:27:27Z
+    - blogName: phastidio.net
+      title: Addizionali Irpef, il tetto che scotta
+      url: https://phastidio.net/2026/12/07/addizionali-irpef-il-tetto-che-scotta/
+      published: 2026-12-07T09:00:00Z
+    - blogName: Paolo Nori
+      title: Una gatta
+      url: https://www.paolonori.it/una-gatta/
+      published: 2026-12-07T07:40:17Z
+    - blogName: Scienza in Rete
+      title: Matematica, Intelligenza Artificiale e il culto del cargo
+      url: https://www.scienzainrete.it/articoli/matematica-intelligenza-artificiale-culto-cargo/
+      published: 2026-12-07T07:00:00Z
+    - blogName: Paolo Nori
+      title: 7 dicembre – Instagram
+      url: https://www.paolonori.it/7-dicembre-instagram/
+      published: 2026-12-07T06:30:24Z
+    - blogName: Le parole e le cose
+      title: Benvenuto, Deleuze! Sul perché, oggi più di ieri, sia consigliabile farsi rizoma
+      url: https://www.leparoleelecose.it/benvenuto-deleuze/
+      published: 2026-12-07T06:28:12Z
+    - blogName: Il Tascabile
+      title: Il matematico riluttante
+      url: https://www.iltascabile.com/scienze/matematico-riluttante/
+      published: 2026-12-07T06:11:24Z
+    - blogName: minima&moralia
+      title: 'Welcome to the machine: puntata 1'
+      url: https://minimaetmoralia.it/societa/welcome-to-the-machine-puntata-1/
+      published: 2026-12-07T06:06:06Z
+    - blogName: Nazione Indiana
+      title: 'Guido Barlozzini: «Il cattivo ladrone»'
+      url: https://www.nazioneindiana.com/2026/12/07/barlozzini/
+      published: 2026-12-07T06:00:27Z
+    - blogName: La Letteratura e Noi
+      title: “Paesi tuoi” e il serbatoio mitico pavesiano
+      url: https://laletteraturaenoi.it/2026/12/07/paesi-tuoi-e-il-serbatoio-mitico-pavesiano/
+      published: 2026-12-07T06:00:00Z
     - blogName: Snaporaz
       title: “Se guardi meglio cosa vedi?” Sulla nuova letteratura solubile
       url: https://www.snaporaz.online/se-guardi-meglio-cosa-vedi-sulla-nuova-letteratura-solubile/
@@ -580,10 +692,6 @@ ita-discuss:
       title: 'Dalla tecnocrazia al tecnopolio: rileggere Neil Postman nell’era digitale e della IA'
       url: https://www.carmillaonline.com/2026/12/06/dalla-tecnocrazia-al-tecnopolio-rileggere-neil-postman-nellera-digitale-e-della-ia/
       published: 2026-12-06T21:00:48Z
-    - blogName: Paolo Nori
-      title: Ci vediamo
-      url: https://www.paolonori.it/ci-vediamo-2/
-      published: 2026-12-06T20:29:44Z
     - blogName: Le parole e le cose
       title: Tanz
       url: https://www.leparoleelecose.it/tanz/
@@ -596,18 +704,6 @@ ita-discuss:
       title: Oggi si capirà che governo avrà Israele
       url: https://www.thesubmarine.it/2026/12/06/oggi-si-capira-che-governo-avra-israele/
       published: 2026-12-06T10:01:22Z
-    - blogName: Paolo Nori
-      title: I russi sono matti
-      url: https://www.paolonori.it/i-russi-sono-matti-4/
-      published: 2026-12-06T09:34:52Z
-    - blogName: Paolo Nori
-      title: Metti
-      url: https://www.paolonori.it/metti-2/
-      published: 2026-12-06T09:15:12Z
-    - blogName: Le parole e le cose
-      title: Sospetti
-      url: https://www.leparoleelecose.it/sospetti/
-      published: 2026-12-06T08:32:59Z
     - blogName: Nazione Indiana
       title: Lo sguardo di Agnès Varda
       url: https://www.nazioneindiana.com/2026/12/06/lo-sguardo-di-agnes-varda/
@@ -624,18 +720,10 @@ ita-discuss:
       title: L’archivio come dispositivo
       url: https://operavivamagazine.org/larchivio-come-dispositivo/
       published: 2026-12-05T15:08:04Z
-    - blogName: Le parole e le cose
-      title: 'Tra trauma e thauma: contenere l’incontenibile'
-      url: https://www.leparoleelecose.it/tra-trauma-e-thauma/
-      published: 2026-12-05T14:43:37Z
     - blogName: Effimera
       title: 'Tax the rich: a che punto siamo – di Unopercentoequo'
       url: http://effimera.org/tax-the-reach-a-che-punto-siamo-di-unopercentoequo/
       published: 2026-12-05T13:39:29Z
-    - blogName: The Submarine
-      title: Al costo della guerra in Iran si aggiunge un altro F-16
-      url: https://www.thesubmarine.it/2026/12/05/al-costo-della-guerra-in-iran-si-aggiunge-un-altro-f-16/
-      published: 2026-12-05T09:36:41Z
     - blogName: phastidio.net
       title: La settimana phastidiosa – 5 dicembre 2026
       url: https://phastidio.net/2026/12/05/la-settimana-phastidiosa-5-dicembre-2026/
@@ -644,22 +732,10 @@ ita-discuss:
       title: La valigia degli autori. Cristiana Minasi / Compagnia Carullo-Minasi
       url: https://minimaetmoralia.it/teatro/la-valigia-degli-autori-cristiana-minasi-compagnia-carullo-minasi/
       published: 2026-12-05T08:49:09Z
-    - blogName: Nazione Indiana
-      title: Palestine 36
-      url: https://www.nazioneindiana.com/2026/12/05/palestine-36/
-      published: 2026-12-05T06:00:30Z
-    - blogName: Snaporaz
-      title: Come si scrive un manuale di scrittura creativa
-      url: https://www.snaporaz.online/come-si-scrive-un-manuale-di-scrittura-creativa/
-      published: 2026-12-04T23:15:44Z
     - blogName: Leonardo Tondelli
       title: THE ROLLING THUNDER RODEO (1)
       url: http://leonardo.blogspot.com/2026/12/the-rolling-thunder-rodeo-1.html
       published: 2026-12-04T21:19:24.881Z
-    - blogName: Carmilla Online
-      title: Si alza il vento / 8 – Isole di calore. I venti son già cambiati, ma son quelli del vivente!
-      url: https://www.carmillaonline.com/2026/12/04/si-alza-il-vento-8-isole-di-calore-i-venti-son-gia-cambiati-ma-son-quelli-del-vivente/
-      published: 2026-12-04T21:00:14Z
     - blogName: OperaViva Magazine
       title: Nelle faglie della storia
       url: https://operavivamagazine.org/nelle-faglie-della-storia/
@@ -672,10 +748,6 @@ ita-discuss:
       title: Il Punto
       url: https://lavoce.info/archives/116422/il-punto-471/
       published: 2026-12-04T10:30:00Z
-    - blogName: The Submarine
-      title: A Gaza si muore di freddo; mandateci degli altri soldati
-      url: https://www.thesubmarine.it/2026/12/04/a-gaza-si-muore-di-freddo-mandateci-degli-altri-soldati/
-      published: 2026-12-04T10:00:13Z
     - blogName: lavoce.info
       title: 'Stipendi bassi, stagnanti e iper tassati: soluzioni?'
       url: https://lavoce.info/archives/116374/stipendi-bassi-stagnanti-e-iper-tassati-soluzioni/
@@ -692,14 +764,6 @@ ita-discuss:
       title: School Phone Ban Benefits Extend Well Beyond Test Scores, New Data Shows – The New York Times
       url: https://blog.quintarelli.it/2026/12/school-phone-ban-benefits-extend-well-beyond-test-scores-new-data-shows-the-new-york-times/
       published: 2026-12-04T08:13:38Z
-    - blogName: Stefano Quintarelli
-      title: NSA Urging Rapid Transition to Post-Quantum Cryptography – Schneier on Security
-      url: https://blog.quintarelli.it/2026/12/nsa-urging-rapid-transition-to-post-quantum-cryptography-schneier-on-security/
-      published: 2026-12-04T08:11:33Z
-    - blogName: Stefano Quintarelli
-      title: 'Nvidia data theft claim: hackers allege 650GB stolen | Cybernews'
-      url: https://blog.quintarelli.it/2026/12/nvidia-data-theft-claim-hackers-allege-650gb-stolen-cybernews/
-      published: 2026-12-04T07:56:45Z
     - blogName: L'Indiscreto
       title: Letteratura, storia e colonialismo su Gaza tra Tasso e Naza
       url: https://www.indiscreto.org/letteratura-storia-e-colonialismo-su-gaza-tra-tasso-e-naza/
@@ -712,10 +776,6 @@ ita-discuss:
       title: Troismi di Marie Darrieussecq
       url: https://www.iltascabile.com/recensioni/troismi-marie-darrieussecq/
       published: 2026-12-04T06:44:36Z
-    - blogName: Nazione Indiana
-      title: Sapere, potere, verità (Foucault a Buffalo)
-      url: https://www.nazioneindiana.com/2026/12/04/sapere-potere-verita-foucault-a-buffalo/
-      published: 2026-12-04T06:00:47Z
     - blogName: La Letteratura e Noi
       title: Un narratore avventizio? Per una rilettura dei romanzi di Romano Luperini
       url: https://laletteraturaenoi.it/2026/12/04/un-narratore-avventizio-per-una-rilettura-dei-romanzi-di-romano-luperini/
@@ -752,18 +812,6 @@ ita-discuss:
       title: 'Speciale Ritorno a Deià #3'
       url: https://www.wumingfoundation.com/giap/2026/12/speciale-ritorno-a-deia-3/
       published: 2026-12-03T07:55:01Z
-    - blogName: Il Tascabile
-      title: Brutti, sporchi e cattivi
-      url: https://www.iltascabile.com/linguaggi/brutti-sporchi-cattivi/
-      published: 2026-12-03T07:50:56Z
-    - blogName: La Letteratura e Noi
-      title: 'Scuola e giustizia davanti all’IA: risposta a Stefano Rossetti'
-      url: https://laletteraturaenoi.it/2026/12/03/scuola-e-giustizia-davanti-allia-risposta-a-stefano-rossetti/
-      published: 2026-12-03T06:00:00Z
-    - blogName: minima&moralia
-      title: “La trilogia dell’umorismo” di Giorgio Baruchello. Un estratto
-      url: https://minimaetmoralia.it/altro/la-trilogia-dellumorismo-di-giorgio-baruchello-un-estratto/
-      published: 2026-12-02T15:20:31Z
     - blogName: Tintoria
       title: 'FICARRA vs VESPA ft. Ficarra e Picone #tintoria #comedy #tintoriapodcast'
       url: https://www.youtube.com/shorts/AYqztYyVa0Y
@@ -772,10 +820,10 @@ ita-discuss:
       title: Educazione e IA
       url: https://www.indiscreto.org/educazione-e-ia/
       published: 2026-12-02T11:04:13Z
-    - blogName: Effimera
-      title: La politica pura e la giustizia. Recensione a Jacques Rancière ‘Il disaccordo. Politica e filosofia’ – di Massimo Villani
-      url: http://effimera.org/la-politica-pura-e-la-giustizia-recensione-a-jacques-ranciere-il-disaccordo-politica-e-filosofia-di-massimo-villani/
-      published: 2026-12-02T09:38:00Z
+    - blogName: Ti spiego il dato
+      title: I dati con cui imparano a uccidere le macchine
+      url: https://www.tispiegoildato.it/p/i-dati-con-cui-imparano-a-uccidere
+      published: 2026-12-02T10:59:36Z
     - blogName: Lipperatura
       title: 'LA CULTURA NON E’ POLITICA: UN’ALTRA STORIA DA POMIGLIANO'
       url: https://www.lipperatura.it/la-cultura-non-e-politica-unaltra-storia-da-pomigliano/
@@ -784,18 +832,6 @@ ita-discuss:
       title: Mosso da una ricerca inquieta
       url: https://www.machina-deriveapprodi.com/post/mosso-da-una-ricerca-inquieta
       published: 2026-12-02T09:25:03Z
-    - blogName: Scienza in Rete
-      title: 'Ibridazione antropogenica: una minaccia sottovalutata per la biodiversità'
-      url: https://www.scienzainrete.it/articoli/ibridazione-antropogenica-biodiversita/
-      published: 2026-12-02T07:00:00Z
-    - blogName: Il Tascabile
-      title: Di dei e mostri
-      url: https://www.iltascabile.com/letterature/dei-mostri/
-      published: 2026-12-02T06:30:09Z
-    - blogName: La Letteratura e Noi
-      title: Stefano Dal Bianco. Cinque poesie
-      url: https://laletteraturaenoi.it/2026/12/02/stefano-dal-bianco-cinque-poesie/
-      published: 2026-12-02T06:27:29Z
     - blogName: Lucy sulla cultura
       title: C’è un prima e un dopo GTA VI
       url: https://lucysullacultura.com/ce-un-prima-e-un-dopo-gta-vi/
@@ -808,34 +844,10 @@ ita-discuss:
       title: Oggetti
       url: https://lucysullacultura.com/oggetti/
       published: 2026-12-01T09:40:04Z
-    - blogName: Fata Morgana Web
-      title: Claudia disambientata
-      url: https://www.fatamorganaweb.it/per-rimanere-insieme-fossati-poli-brusco/
-      published: 2026-12-01T09:21:27Z
-    - blogName: Lipperatura
-      title: 'SUL POTERE, SULL’INCAPACITA’ DI VEDERE: LA SCIARPA DI SIR GAWAIN'
-      url: https://www.lipperatura.it/sul-potere-sullincapacita-di-vedere-la-sciarpa-di-sir-gawain/
-      published: 2026-12-01T08:36:53Z
-    - blogName: phastidio.net
-      title: Spagna, svolta a destra e vincoli di realtà
-      url: https://phastidio.net/2026/12/01/spagna-svolta-a-destra-e-vincoli-di-realta/
-      published: 2026-12-01T08:30:00Z
-    - blogName: Fata Morgana Web
-      title: B come Bertolucci
-      url: https://www.fatamorganaweb.it/bertolucci-a-z-guerra/
-      published: 2026-12-01T07:59:10Z
     - blogName: Leonardo Tondelli
       title: Anche Tajani, antisemita (anche Calenda!)
       url: http://leonardo.blogspot.com/2026/12/anche-tajani-antisemita-anche-calenda.html
       published: 2026-12-01T00:48:00Z
-    - blogName: Fata Morgana Web
-      title: È questa la fine?
-      url: https://www.fatamorganaweb.it/it-ends/
-      published: 2026-11-30T21:25:42Z
-    - blogName: L'Indiscreto
-      title: Raccontando la guerra, anch’io scelgo cosa tacere
-      url: https://www.indiscreto.org/raccontando-la-guerra-anchio-scelgo-cosa-tacere/
-      published: 2026-11-30T11:40:07Z
     - blogName: Machina
       title: È finita la pace
       url: https://www.machina-deriveapprodi.com/post/%C3%A8-finita-la-pace
@@ -856,6 +868,10 @@ ita-discuss:
       title: E sebbene non sempre si ricordi il motivo per cui
       url: https://francoberardi.substack.com/p/e-sebbene-non-sempre-si-ricordi-il
       published: 2026-11-29T12:06:38Z
+    - blogName: Ti spiego il dato
+      title: Uccelli marini diventati agenti di sorveglianza marittima e altre data-notizie
+      url: https://www.tispiegoildato.it/p/uccelli-marini-diventati-agenti-di
+      published: 2026-11-29T08:13:42Z
     - blogName: Il Primo Amore
       title: '“La mia vita, senza di me”: su Alessandra Saugo #3 / Il trauma, la malattia e la morte precoce'
       url: https://www.ilprimoamore.com/la-mia-vita-senza-di-me-su-alessandra-saugo-3-il-trauma-la-malattia-e-la-morte-precoce/
@@ -888,10 +904,6 @@ ita-discuss:
       title: Un movimento sull’orlo di ignoti domani
       url: https://francoberardi.substack.com/p/un-movimento-sullorlo-di-ignoti-domani
       published: 2026-11-26T16:18:15Z
-    - blogName: Leonardo Tondelli
-      title: Il Furioso, un poema giocabile
-      url: http://leonardo.blogspot.com/2026/11/il-furioso-un-poema-giocabile.html
-      published: 2026-11-26T00:16:24.958Z
     - blogName: Franco Berardi Bifo
       title: Disertare l’idiozia della nazione
       url: https://francoberardi.substack.com/p/disertare-lidiozia-della-nazione
@@ -900,6 +912,10 @@ ita-discuss:
       title: Il più letterario degli animali
       url: https://medusanewsletter.substack.com/p/il-piu-letterario-degli-animali
       published: 2026-11-25T16:24:42Z
+    - blogName: Ti spiego il dato
+      title: Che poi di dati sulla violenza di genere ne abbiamo. Ma non vengono usati. Perché?
+      url: https://www.tispiegoildato.it/p/che-poi-di-dati-sulla-violenza-di
+      published: 2026-11-25T13:11:50Z
     - blogName: NOT | Nero
       title: L’ucronia transumana di Metcalf
       url: https://not.neroeditions.com/lucronia-transumana-di-metcalf/
@@ -908,10 +924,6 @@ ita-discuss:
       title: 'GTA VI: Paura, delirio e vita quotidiana a Leonida'
       url: https://www.linkideeperlatv.it/gta-vi-paura-delirio-e-vita-quotidiana-a-leonida/
       published: 2026-11-25T09:30:00Z
-    - blogName: Link. Idee per la tv
-      title: Vent’anni di The Jackal
-      url: https://www.linkideeperlatv.it/ventanni-di-the-jackal/
-      published: 2026-11-23T09:30:00Z
     - blogName: Claudio Giunta
       title: La carta per i ricchi, l’ebook per i poveri
       url: https://claudiogiunta.it/2026/11/la-carta-per-i-ricchi-lebook-per-i-poveri/
@@ -964,11 +976,11 @@ ita-discuss:
       title: Su “A me mi ha rovinato il tennis” di Ubaldo Berti
       url: https://claudiogiunta.it/2026/11/su-a-me-mi-ha-rovinato-il-tennis-di-ubaldo-berti/
       published: 2026-11-09T09:04:27Z
-    - blogName: Link Molto Belli
-      title: 'Link Molto Belli: Beatles paralleli'
-      url: https://linkmoltobelli.substack.com/p/link-molto-belli-beatles-paralleli
-      published: 2026-11-07T07:26:29Z
 language:
+    - blogName: Language Log
+      title: '"Friendly fire"'
+      url: https://languagelog.ldc.upenn.edu/nll/?p=74740&utm_source=rss&utm_medium=rss&utm_campaign=friendly-fire
+      published: 2026-12-07T11:22:10Z
     - blogName: arxiv.org>cs.CL
       title: 'gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries'
       url: https://arxiv.org/abs/2612.07866
@@ -989,10 +1001,6 @@ language:
       title: The NAME of it all
       url: https://languagelog.ldc.upenn.edu/nll/?p=74722&utm_source=rss&utm_medium=rss&utm_campaign=the-name-of-it-all
       published: 2026-12-05T10:35:55Z
-    - blogName: Language Log
-      title: Cyclic Attractors, Semantic Collapse, or … ?
-      url: https://languagelog.ldc.upenn.edu/nll/?p=74714&utm_source=rss&utm_medium=rss&utm_campaign=cyclic-attractors-semantic-collapse-or
-      published: 2026-12-03T15:53:49Z
     - blogName: GLOSSA
       title: Datives of agent in Latin: A case for the distinction between conceptual and grammatical agentivity
       url: https://www.glossa-journal.org/article/id/10712/
@@ -1033,11 +1041,19 @@ language:
       title: Q&A weekly thread - November 09, 2026 - post all questions here!
       url: https://www.reddit.com/r/linguistics/comments/1xrpvbi/qa_weekly_thread_november_09_2026_post_all/
       published: 2026-11-09T12:00:50Z
-    - blogName: Linguistic Discovery
-      title: AI is helping scholars understand ancient tablets, documents, and inscriptions
-      url: https://linguisticdiscovery.com/posts/2026-44/
-      published: 2026-11-07T10:00:00Z
 pg/db:
+    - blogName: Christophe Pettus
+      title: 'All Your GUCs in a Row: the ssl parameters'
+      url: https://thebuild.com/blog/all-your-gucs-in-a-row-the-ssl-parameters/
+      published: 2026-12-08T02:00:00Z
+    - blogName: Damien Clochard
+      title: 'PGRX 0.20 : construisez vos propres paquets RPM/DEB'
+      url: https://blog.taadeem.net//french/2026/12/07/pgrx_0_20_paquets
+      published: 2026-12-07T12:30:36Z
+    - blogName: Richard Yen
+      title: 'Postgres 19: RIP VACUUM FULL, Long Live REPACK (CONCURRENTLY)'
+      url: http://richyen.com/postgres/2026/12/07/postgresql_19_repack.html
+      published: 2026-12-07T06:00:00Z
     - blogName: Metadata
       title: TLA+'s sudden rise to stardom
       url: https://muratbuffalo.blogspot.com/2026/12/tlas-sudden-rise-to-stardom.html
@@ -1082,10 +1098,6 @@ pg/db:
       title: 'Continuous reinvention: Volumes that fit'
       url: https://www.allthingsdistributed.com/2026/12/continuous-reinvention-volumes-that-fit.html?utm_campaign=inbound&utm_source=rss
       published: 2026-12-03T14:00:00Z
-    - blogName: Christophe Pettus
-      title: 'All Your GUCs in a Row: session_replication_role'
-      url: https://thebuild.com/blog/all-your-gucs-in-a-row-session_replication_role/
-      published: 2026-12-03T02:00:00Z
     - blogName: Adam Wright
       title: PostgreSQL 19 supports post-quantum key exchange, but a default install doesn’t use it
       url: https://theadamwright.github.io/2026/12/03/Post-Quantum-Key-Exchange-In-PostgreSQL-19.html
@@ -1290,27 +1302,71 @@ pg/db:
       title: An Index Scan Is Only Half the Story
       url: http://richyen.com/postgres/2026/11/09/index_scan_scattered_heap.html
       published: 2026-11-09T05:00:00Z
-    - blogName: Dave Stokes
-      title: 'Is PostgreSQL Really Winning Part 2: The Evidence Beyond the Rankings'
-      url: https://stokerpostgresql.blogspot.com/2026/11/is-postgresql-really-winning-part-2.html
-      published: 2026-11-07T17:11:16.775Z
 programming:
-    - blogName: Simon Willison
-      title: LLM UI Smells & How to Avoid Them
-      url: https://simonwillison.net/2026/Dec/7/llm-ui-smells/
-      published: 2026-12-07T05:33:18Z
     - blogName: Hackaday
-      title: Making Thermal Optics from Sulfur in the Home Lab
-      url: https://hackaday.com/2026/12/06/making-thermal-optics-from-sulfur-in-the-home-lab/
-      published: 2026-12-07T03:00:00Z
+      title: Drone Tracks Scents With Silk Moth Antenna Detector
+      url: https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/
+      published: 2026-12-08T09:00:46Z
+    - blogName: Hackaday
+      title: Inside a Trojan Power Strip
+      url: https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/
+      published: 2026-12-08T06:00:32Z
+    - blogName: Brandur Leach
+      title: 'Atom #hgfrryc'
+      url: https://brandur.org/atoms/hgfrryc
+      published: 2026-12-08T03:39:37Z
+    - blogName: Hackaday
+      title: Single Atom Nuclear Magnetic Resonance With a Local Probe
+      url: https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/
+      published: 2026-12-08T03:00:04Z
+    - blogName: Simon Willison
+      title: The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)
+      url: https://simonwillison.net/2026/Dec/7/llm/
+      published: 2026-12-07T23:57:32Z
+    - blogName: Simon Willison
+      title: A web app for running live transcription through Cohere Transcribe 2
+      url: https://simonwillison.net/2026/Dec/7/transcribe-2/
+      published: 2026-12-07T21:46:56Z
+    - blogName: Linus Åkesson
+      title: Making Sense of RP2350 DMA Data Requests
+      url: http://www.linusakesson.net/programming/rp2350/dreq.php
+      published: 2026-12-07T21:38:53Z
+    - blogName: antirez
+      title: Modelli open o di frontiera?
+      url: https://www.youtube.com/watch?v=LrZTe8SwruE
+      published: 2026-12-07T17:50:02Z
+    - blogName: LWN.net
+      title: '[$] A native API for Linux configuration: varlink + systemd'
+      url: https://lwn.net/Articles/1107815/
+      published: 2026-12-07T17:36:05Z
+    - blogName: LWN.net
+      title: Security updates for Monday
+      url: https://lwn.net/Articles/1112004/
+      published: 2026-12-07T14:27:24Z
+    - blogName: Modern C
+      title: 'Lua 5.5 in Pure Go: the Reference Implementation, Translated'
+      url: https://modern-c.blogspot.com/2026/12/lua-55-in-pure-go-reference.html
+      published: 2026-12-07T10:29:23Z
+    - blogName: Internals for Interns
+      title: What Goes On Behind a GUI
+      url: https://internals-for-interns.com/posts/behind-a-gui/
+      published: 2026-12-07T08:00:00Z
+    - blogName: Simon Willison
+      title: datasette-llm 0.3a0
+      url: https://simonwillison.net/2026/Dec/7/datasette-llm-2/
+      published: 2026-12-07T07:03:41Z
+    - blogName: Math ∩ Programming
+      title: Circuitboard Quilts
+      url: https://www.jeremykun.com/shortform/2026-12-06-2216/
+      published: 2026-12-07T06:16:29Z
     - blogName: LWN.net
       title: Kernel prepatch 7.4-rc6
       url: https://lwn.net/Articles/1111669/
       published: 2026-12-07T00:22:57Z
-    - blogName: Hackaday
-      title: 'Hackaday Links: December 6, 2026'
-      url: https://hackaday.com/2026/12/06/hackaday-links-december-6-2026/
-      published: 2026-12-07T00:00:37Z
+    - blogName: Computers Are Bad
+      title: advent of places - sugarite canyon
+      url: https://computer.rip/2026-12-07-advent-7.html
+      published: 2026-12-07T00:00:00Z
     - blogName: Dave Cheney
       title: 'Avent of TinyGo: //go:inline'
       url: https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline
@@ -1323,26 +1379,18 @@ programming:
       title: 'Atom #hgexm52'
       url: https://brandur.org/atoms/hgexm52
       published: 2026-12-06T21:52:12Z
-    - blogName: Simon Willison
-      title: Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)
-      url: https://simonwillison.net/2026/Dec/6/datasette-apps/
-      published: 2026-12-06T21:40:29Z
-    - blogName: Hackaday
-      title: Running a Clock Alphabetically
-      url: https://hackaday.com/2026/12/06/running-a-clock-alphabetically/
-      published: 2026-12-06T21:00:00Z
     - blogName: antirez
       title: Vi consiglio di seguire Luca Nardi @lucanardi_space
       url: https://www.youtube.com/watch?v=Bv_fRK82szE
       published: 2026-12-06T19:28:20Z
-    - blogName: LWN.net
-      title: Five more stable kernel updates
-      url: https://lwn.net/Articles/1111654/
-      published: 2026-12-06T15:09:49Z
     - blogName: Computerphile
       title: The End of "Set & Forget" Security - Computerphile
       url: https://www.youtube.com/shorts/7ho6vc1HCuE
       published: 2026-12-06T13:00:30Z
+    - blogName: Fernando Borretti
+      title: Born Against
+      url: https://borretti.me/article/born-against
+      published: 2026-12-06T13:00:00Z
     - blogName: Bert Hubert
       title: If Europe does not support the ICC, then what good is Europe?
       url: https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/
@@ -1363,10 +1411,6 @@ programming:
       title: Seeing Red
       url: https://feed.tedium.co/link/15204/17559294/tedium-red-custom-cms-astro-platform
       published: 2026-12-06T00:00:00Z
-    - blogName: Simon Willison
-      title: Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)
-      url: https://simonwillison.net/2026/Dec/5/datasette-agent/
-      published: 2026-12-05T23:57:34Z
     - blogName: Computerphile
       title: Quantum Computer Bigger than the Observable Universe? - Computerphile
       url: https://www.youtube.com/shorts/wD6PIkC2mBg
@@ -1391,21 +1435,9 @@ programming:
       title: AI Math Proofs, The Factorization Analogy- Computerphile
       url: https://www.youtube.com/shorts/lu3m3ROlnfE
       published: 2026-12-04T15:00:05Z
-    - blogName: antirez
-      title: Sul ritardo dei modelli open, a due anni da DeepSeek v3
-      url: https://www.youtube.com/watch?v=RBZUickQQtY
-      published: 2026-12-04T14:56:16Z
-    - blogName: LWN.net
-      title: '[$] A step toward scatterlist removal'
-      url: https://lwn.net/Articles/1111121/
-      published: 2026-12-04T14:51:46Z
     - blogName: taylor.town
       title: fish
       url: https://taylor.town/fish
-      published: 2026-12-04T00:00:00Z
-    - blogName: Computers Are Bad
-      title: advent of places - kelly butte
-      url: https://computer.rip/2026-12-04-advent-4.html
       published: 2026-12-04T00:00:00Z
     - blogName: Zig Devlog
       title: Package Conflict Management and Build System Documentation
@@ -1419,14 +1451,14 @@ programming:
       title: A weird little terminal emulator
       url: https://drewdevault.com/blog/A-weird-little-terminal/
       published: 2026-12-04T00:00:00Z
-    - blogName: Brandur Leach
-      title: 'Atom #hgcrrns'
-      url: https://brandur.org/atoms/hgcrrns
-      published: 2026-12-03T14:25:19Z
     - blogName: Fernando Borretti
       title: The LessWrong House Style
       url: https://borretti.me/article/the-lesswrong-house-style
       published: 2026-12-03T13:00:00Z
+    - blogName: ongoing by Tim Bray
+      title: YouTube Is Abusive
+      url: https://www.tbray.org/ongoing/When/202x/2026/12/02/YouTube-Is-Abusive
+      published: 2026-12-02T20:00:00Z
     - blogName: Modern C
       title: 'Thank you: modernc.org/sqlite in the SQLite drivers benchmarks, 26.12'
       url: https://modern-c.blogspot.com/2026/12/thank-you-moderncorgsqlite-in-sqlite.html
@@ -1567,10 +1599,6 @@ programming:
       title: Inside encoding/json/v2
       url: https://internals-for-interns.com/posts/go-json-v2/
       published: 2026-11-24T08:00:00Z
-    - blogName: Math ∩ Programming
-      title: Daring theory to care about the real world
-      url: https://www.jeremykun.com/shortform/2026-11-23-2007/
-      published: 2026-11-24T04:07:19Z
     - blogName: Drew DeVault
       title: 'sneakernet: a slow, decentralized messaging network'
       url: https://drewdevault.com/blog/Introducing-sneakernet/
@@ -1603,10 +1631,6 @@ programming:
       title: 'Fragments: November 20'
       url: https://martinfowler.com/fragments/2026-11-20.html
       published: 2026-11-20T18:38:00Z
-    - blogName: Fernando Borretti
-      title: 'Re: Riemann'
-      url: https://borretti.me/article/re-riemann
-      published: 2026-11-20T13:00:00Z
     - blogName: Fly.io
       title: 'Petsem: Sometimes Dead Is Better'
       url: https://fly.io/blog/petsem/
@@ -1647,10 +1671,6 @@ programming:
       title: The curl 30 years gource
       url: https://daniel.haxx.se/blog/2026/11/18/the-curl-30-years-gource/
       published: 2026-11-17T23:19:19Z
-    - blogName: Modern C
-      title: What the GitHub Secure Open Source Fund changed in modernc.org/sqlite
-      url: https://modern-c.blogspot.com/2026/11/what-github-secure-open-source-fund.html
-      published: 2026-11-17T19:52:01Z
     - blogName: daniel.haxx.se
       title: Actual curl rewrites in rust
       url: https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/
@@ -1659,10 +1679,6 @@ programming:
       title: Remote EngFlow caching meets an old G4
       url: https://jmmv.dev/2026/11/engflow-cache-and-carry.html
       published: 2026-11-16T16:00:00Z
-    - blogName: Internals for Interns
-      title: eBPF
-      url: https://internals-for-interns.com/posts/linux-kernel-ebpf/
-      published: 2026-11-16T08:00:00Z
     - blogName: Register Spill
       title: 'Joy & Curiosity #106'
       url: https://registerspill.thorstenball.com/p/joy-and-curiosity-106
@@ -1707,51 +1723,79 @@ programming:
       title: AI and Irontown
       url: https://lucumr.pocoo.org/2026/11/9/irontown/
       published: 2026-11-09T00:00:00Z
-    - blogName: ongoing by Tim Bray
-      title: Long Links (with Pangram)
-      url: https://www.tbray.org/ongoing/When/202x/2026/11/08/Long-Links
-      published: 2026-11-08T20:00:00Z
     - blogName: Ken Shirriff's blog
       title: Reverse engineering a vintage diode-transistor logic chip
       url: http://www.righto.com/2026/11/signetics-st680a-dtl-nand.html
       published: 2026-11-08T16:12:25Z
-    - blogName: Register Spill
-      title: 'Joy & Curiosity #105'
-      url: https://registerspill.thorstenball.com/p/joy-and-curiosity-105
-      published: 2026-11-08T08:24:03Z
-    - blogName: Julio Merino (jmmv.dev)
-      title: Unattended reboots with encrypted disks
-      url: https://jmmv.dev/2026/11/zkeys-intro.html
-      published: 2026-11-07T15:00:00Z
 security:
     - blogName: CVE Trending Now
-      title: CVE-2026-80326
-      url: https://cvemon.intruder.io/cves/CVE-2026-80326
-      published: 2026-12-07T05:18:04Z
+      title: CVE-2026-42897
+      url: https://cvemon.intruder.io/cves/CVE-2026-42897
+      published: 2026-12-08T09:17:05Z
     - blogName: CVE Trending Now
-      title: CVE-2026-80325
-      url: https://cvemon.intruder.io/cves/CVE-2026-80325
-      published: 2026-12-07T05:18:04Z
+      title: CVE-2026-35616
+      url: https://cvemon.intruder.io/cves/CVE-2026-35616
+      published: 2026-12-08T09:17:05Z
     - blogName: CVE Trending Now
-      title: CVE-2026-145650
-      url: https://cvemon.intruder.io/cves/CVE-2026-145650
-      published: 2026-12-07T05:18:04Z
+      title: CVE-2026-145693
+      url: https://cvemon.intruder.io/cves/CVE-2026-145693
+      published: 2026-12-08T09:17:05Z
     - blogName: BleepingComputer
-      title: ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers
-      url: https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/
-      published: 2026-12-06T21:27:55Z
+      title: Woolworths shuts down website, online shopping after new breach
+      url: https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/
+      published: 2026-12-08T08:38:40Z
     - blogName: BleepingComputer
-      title: Liberty Mutual investigates data breach after hackers email customers
-      url: https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/
-      published: 2026-12-06T21:01:30Z
+      title: Fortra revokes all Cobalt Strike license keys after cyberattack
+      url: https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/
+      published: 2026-12-08T07:36:09Z
+    - blogName: DEFCON
+      title: DEF CON SG1- PSV - Our Fight Against Scams -  Assistant Commissioner of Police Aileen Yap
+      url: https://www.youtube.com/watch?v=WslzMbFhhbE
+      published: 2026-12-08T02:06:34Z
+    - blogName: DEFCON
+      title: 'DEF CON SG1 - PSV - Scams @ Scale: Defending Public Safety w Agentic Micro-SOCs - Vinay Sachidananda'
+      url: https://www.youtube.com/watch?v=NXA1PXYxJC4
+      published: 2026-12-08T02:06:34Z
+    - blogName: DEFCON
+      title: 'DEF CON SG1 - PSV - Scale the Pyramid: Automating Malware Analysis w Karton & MCPs - Ng Yoon Yik'
+      url: https://www.youtube.com/watch?v=_2GQgrAnYmM
+      published: 2026-12-08T02:06:34Z
     - blogName: BleepingComputer
-      title: Principal Financial Group hit by cyberattack, takes systems offline
-      url: https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/
-      published: 2026-12-06T18:36:49Z
+      title: AARP takes systems offline over AI-related security concerns
+      url: https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/
+      published: 2026-12-08T01:25:53Z
     - blogName: Ransomnews
-      title: Inception lists KFC and Taco Bell, flagged a day earlier
-      url: https://ransomnews.com/inception-kfc-taco-bell-astrazeneca-abbvie-2026/
-      published: 2026-12-06T10:25:48Z
+      title: 'n0n retailer claims: 8 of 12 sites run Bloomreach'
+      url: https://ransomnews.com/n0n-retail-claims-bloomreach-search-data-2026/
+      published: 2026-12-07T22:15:33Z
+    - blogName: Ransomnews
+      title: Nestlé probes $80m ransom claim; NYCERS, Swiss bank listed
+      url: https://ransomnews.com/nestle-emperador-nycers-maerki-baumann-claims-2026/
+      published: 2026-12-07T21:39:55Z
+    - blogName: Ransomnews
+      title: The Gentlemen list Allianz Life, breached in 2025
+      url: https://ransomnews.com/allianz-life-the-gentlemen-ransomware-claim-2026/
+      published: 2026-12-07T21:39:52Z
+    - blogName: Malwarebytes
+      title: Your bank may have sent your SSN to Reddit and X
+      url: https://www.malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x
+      published: 2026-12-07T14:22:58Z
+    - blogName: 'The Register - Security: Cyber-crime'
+      title: LG battery biz pulls plug on factories worldwide after cyberattack
+      url: https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932
+      published: 2026-12-07T13:15:00Z
+    - blogName: Malwarebytes
+      title: Hackers claim they leaked Liberty Mutual customers’ home photos
+      url: https://www.malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos
+      published: 2026-12-07T12:36:16Z
+    - blogName: Schneier on Security
+      title: Privacy Violations in LLMs
+      url: https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html
+      published: 2026-12-07T12:03:20Z
+    - blogName: Malwarebytes
+      title: A week in security (November 30 – December 6)
+      url: https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6
+      published: 2026-12-07T08:01:00Z
     - blogName: Schneier on Security
       title: 'Friday Squid Blogging: Giant Squid in Newfoundland'
       url: https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html
@@ -1760,10 +1804,6 @@ security:
       title: The Encryption Secret Governments Won't Explain
       url: https://www.internationalcyberdigest.com/the-encryption-secret-governments-wont-explain/
       published: 2026-12-04T21:55:49Z
-    - blogName: Malwarebytes
-      title: Extortion gang emails LifeStance patients a link to leaked data
-      url: https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data
-      published: 2026-12-04T15:52:15Z
     - blogName: 'The Register - Security: Cyber-crime'
       title: AI-wielding crooks help themselves to DoorDash user data
       url: https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694
@@ -1772,38 +1812,14 @@ security:
       title: Detecting Police Cars Using Wi-Fi and Bluetooth
       url: https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html
       published: 2026-12-04T12:02:30Z
-    - blogName: Ransomnews
-      title: 'BreachForums leak: dumped on 11 August by a new admin'
-      url: https://ransomnews.com/breachforums-bf-st-leak-admin-dump-2026/
-      published: 2026-12-04T12:00:33Z
-    - blogName: Malwarebytes
-      title: 'Sex, drugs, and knives: Amazon cracks down on kids’ AI toys'
-      url: https://www.malwarebytes.com/blog/ai/2026/12/sex-drugs-and-knives-amazon-cracks-down-on-kids-ai-toys
-      published: 2026-12-04T11:27:25Z
-    - blogName: Ransomnews
-      title: Sophos says 54% of enterprises paid; public records say 7%
-      url: https://ransomnews.com/sophos-enterprise-ransomware-2026-payment-rate/
-      published: 2026-12-04T07:14:50Z
     - blogName: 'The Register - Security: Cyber-crime'
       title: Woolworths suspends loyalty program as 14 million members’ PII compromised
       url: https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540
       published: 2026-12-04T07:03:00Z
-    - blogName: 'The Register - Security: Cyber-crime'
-      title: Nvidia ransomed again, crew claims execs didn’t care
-      url: https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398
-      published: 2026-12-03T20:07:51Z
-    - blogName: Malwarebytes
-      title: Android 17 update fixes flaws that require no user interaction
-      url: https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction
-      published: 2026-12-03T17:51:48Z
     - blogName: Guerre di Rete
       title: Quando le allucinazioni dell’AI diventano un rischio militare
       url: https://www.guerredirete.it/quando-le-allucinazioni-dellai-diventano-un-rischio-militare
       published: 2026-12-03T13:17:00Z
-    - blogName: Schneier on Security
-      title: NSA Urging Rapid Transition to Post-Quantum Cryptography
-      url: https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html
-      published: 2026-12-03T12:25:37Z
     - blogName: Filippo Valsorda
       title: What to Make of the NSA Advisory
       url: https://words.filippo.io/nsa-advisory/
