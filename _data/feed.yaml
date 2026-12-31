@@ -1,24 +1,28 @@
 eng-discuss:
+    - blogName: techdirt
+      title: 'Dr. Peter Hotez: Expect A ‘Massive Surge’ Of Measles Cases In 2027'
+      url: https://www.techdirt.com/2026/12/30/dr-peter-hotez-expect-a-massive-surge-of-measles-cases-in-2027/
+      published: 2026-12-31T03:39:00Z
+    - blogName: The Guardian
+      title: Trump reportedly mulling new attacks on Iran
+      url: https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports
+      published: 2026-12-31T02:29:02Z
+    - blogName: The Guardian
+      title: 'Monkey see, monkey tee: how internet memes become merch ‘within minutes’'
+      url: https://www.theguardian.com/fashion/2026/dec/31/how-internet-memes-become-merch-within-minutes-punch-the-monkey-neil-the-seal
+      published: 2026-12-31T02:25:54Z
+    - blogName: The Guardian
+      title: '‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch'
+      url: https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch
+      published: 2026-12-31T01:09:30Z
     - blogName: Internet Archive
       title: Results of Union Vote
       url: https://blog.archive.org/2026/12/30/results-of-union-vote/
       published: 2026-12-30T23:37:25Z
-    - blogName: The Guardian
-      title: Black and Asian women significantly less likely to have successful IVF, study finds
-      url: https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study
-      published: 2026-12-30T23:30:34Z
-    - blogName: The Guardian
-      title: Ukraine hit by huge missile and drone attack shortly before start of ceasefire
-      url: https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire
-      published: 2026-12-30T23:18:16Z
     - blogName: techdirt
       title: DOJ Anti-Trust Lawyers Make It Clear They’d Rather Quit Than Defend Trump’s Immigration Policies
       url: https://www.techdirt.com/2026/12/30/doj-anti-trust-lawyers-make-it-clear-theyd-rather-quit-than-defend-trumps-immigration-policies/
       published: 2026-12-30T23:15:52Z
-    - blogName: The Guardian
-      title: 'Aston Villa 2-5 Liverpool: Premier League – as it happened'
-      url: https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates
-      published: 2026-12-30T23:13:12Z
     - blogName: The Verge
       title: The EPA won’t pull the plug on its online archive just yet
       url: https://www.theverge.com/policy/1063798/epa-web-archive-delay
@@ -35,10 +39,10 @@ eng-discuss:
       title: 'Ctrl-Alt-Speech: Hopes & Fears For 2027 (Teaser)'
       url: https://www.techdirt.com/2026/12/30/ctrl-alt-speech-hopes-fears-for-2027-teaser/
       published: 2026-12-30T21:11:52Z
-    - blogName: techdirt
-      title: Mexico Seems Determined To Repeat The Mistakes Of France’s ‘Three Strikes’ Hadopi Law
-      url: https://www.techdirt.com/2026/12/30/mexico-seems-determined-to-repeat-the-mistakes-of-frances-three-strikes-hadopi-law/
-      published: 2026-12-30T19:20:33Z
+    - blogName: phys.org
+      title: Study identifies invasive plants that can intensify wildfires in Chile
+      url: https://phys.org/news/2026-12-invasive-wildfires-chile.html
+      published: 2026-12-30T20:20:01Z
     - blogName: Scientific American
       title: Massive New Year’s storm brings highest possible flood risk to Los Angeles
       url: https://www.scientificamerican.com/article/massive-new-years-storm-brings-highest-possible-flood-risk-to-los-angeles/
@@ -87,10 +91,6 @@ eng-discuss:
       title: How Scientists Turned a Fish into a Laser
       url: https://nautil.us/how-scientists-turned-a-fish-into-a-laser-1288082/
       published: 2026-12-30T13:00:00Z
-    - blogName: phys.org
-      title: Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force
-      url: https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html
-      published: 2026-12-30T12:00:01Z
     - blogName: Scientific American
       title: What happened to AI that made it so good at math this year?
       url: https://www.scientificamerican.com/article/what-happened-to-ai-that-made-it-so-good-at-math-this-year/
@@ -107,6 +107,10 @@ eng-discuss:
       title: FrostWire Launches BitTorrent Client for AI Agents
       url: https://torrentfreak.com/frostwire-launches-bittorrent-client-for-ai-agents/
       published: 2026-12-30T07:22:05Z
+    - blogName: xkcd
+      title: Full Control
+      url: https://xkcd.com/3344/
+      published: 2026-12-30T00:00:00Z
     - blogName: kottke.org
       title: 'NYT Cooking: Our 50 Most Popular Recipes of 2026,...'
       url: https://kottke.org/26/12/0050228-our-50-most-popular-recip
@@ -200,10 +204,6 @@ eng-discuss:
       title: How grassroots workers are taking back AI power
       url: https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds
       published: 2026-12-23T11:00:00Z
-    - blogName: xkcd
-      title: Observatory
-      url: https://xkcd.com/3341/
-      published: 2026-12-23T00:00:00Z
     - blogName: Branko Milanovic
       title: Serbia between Gramscian direct democracy and representative parliamentary system
       url: https://branko2f7.substack.com/p/serbia-between-gramscian-direct-democracy
@@ -519,10 +519,22 @@ indiemedia:
       title: Proprietà comune non esclusiva
       url: https://grafton9.net/blog/common-non-proprietary-ownership/
       published: 2026-12-26T06:00:00Z
+    - blogName: Internazionale
+      title: I migliori libri per ragazze e ragazzi del 2026
+      url: https://www.internazionale.it/opinione//2026/12/25/migliori-libri-ragazzi-2026
+      published: 2026-12-25T04:44:02Z
     - blogName: Romattiva
       title: AntiXmasBenefitParty@AteneoOccupato 25/12
       url: https://www.romattiva.org/antixmasbenefitpartyateneooccupato-25-12/
       published: 2026-12-24T10:39:28Z
+    - blogName: Internazionale
+      title: L’azienda europea al centro del braccio di ferro tra Cina e Stati Uniti
+      url: https://www.internazionale.it/opinione/pierre-haski/2026/12/24/asml-chip-europa
+      published: 2026-12-24T08:14:14Z
+    - blogName: Internazionale
+      title: I giorni di Natale in un carcere italiano
+      url: https://www.internazionale.it/reportage/annalisa-camilli/2026/12/24/carcere-prato-proteste-diario
+      published: 2026-12-24T04:44:01Z
     - blogName: Romattiva
       title: BenefitSpeseLegali@Brancaleone 26/12
       url: https://www.romattiva.org/benefitspeselegalibrancaleone-26-12/
@@ -668,18 +680,6 @@ ita-discuss:
       title: La trama invisibile. Chiharu Shiota e la forma dell’assenza
       url: https://www.nazioneindiana.com/2026/12/30/la-trama-invisibile-chiharu-shiota-e-la-forma-dellassenza/
       published: 2026-12-30T06:00:00Z
-    - blogName: Internazionale
-      title: Il futuro incerto del regime cubano
-      url: https://www.internazionale.it/notizie/silvia-blanco/2026/12/30/attacco-cuba-incertezza
-      published: 2026-12-30T04:55:01Z
-    - blogName: Internazionale
-      title: Israele sta devastando l’ecosistema del sud del Libano
-      url: https://www.internazionale.it/video/2026/12/30/israele-sud-del-libano
-      published: 2026-12-30T04:34:01Z
-    - blogName: Internazionale
-      title: Le proteste in Albania e l’esempio serbo
-      url: https://www.internazionale.it/notizie/jetmira-delia-kaci/2026/12/30/proteste-albania
-      published: 2026-12-30T04:05:02Z
     - blogName: Snaporaz
       title: La masturbazione femminile come forma
       url: https://www.snaporaz.online/la-masturbazione-femminile-come-forma/
@@ -1312,6 +1312,18 @@ pg/db:
       published: 2026-12-01T14:23:49Z
 programming:
     - blogName: Hackaday
+      title: 'FLOSS Weekly Episode 887: The Fractured Whiteboard'
+      url: https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/
+      published: 2026-12-31T03:00:45Z
+    - blogName: null program
+      title: 'wasmdevkit: a portable WebAssembly development kit for Windows'
+      url: https://nullprogram.com/blog/2026/12/31/
+      published: 2026-12-31T00:15:56Z
+    - blogName: Hackaday
+      title: FPGA Tetris Does It All Without a CPU
+      url: https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/
+      published: 2026-12-31T00:00:21Z
+    - blogName: Hackaday
       title: Can You Imagine a More Exciting PS2 Game Than Windows NT?
       url: https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/
       published: 2026-12-30T21:00:37Z
@@ -1327,14 +1339,6 @@ programming:
       title: Le fini e gli inizi
       url: https://www.youtube.com/watch?v=PCI9WJPgOW0
       published: 2026-12-30T17:50:07Z
-    - blogName: Hackaday
-      title: Three Years of Looking Up, Visualized
-      url: https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/
-      published: 2026-12-30T16:30:08Z
-    - blogName: Hackaday
-      title: Even a Pile of Matchboxes Can Learn
-      url: https://hackaday.com/2026/12/30/even-a-pile-of-matchboxes-can-learn/
-      published: 2026-12-30T15:00:18Z
     - blogName: LWN.net
       title: '[$] Paperless-ngx: a document-management system'
       url: https://lwn.net/Articles/1107829/
@@ -1763,23 +1767,19 @@ programming:
       title: 'Unikernels in 2026 part 3: Thomas Gazagnaire'
       url: https://buttondown.com/justincormack/archive/unikernels-in-2026-part-3-thomas-gazagnaire/
       published: 2026-12-01T21:19:02Z
-    - blogName: Xe Iaso
-      title: Temporary credentials travel with requests
-      url: https://www.tigrisdata.com/blog/temp-creds/
-      published: 2026-12-01T00:00:00Z
 security:
     - blogName: CVE Trending Now
-      title: CVE-2026-52910
-      url: https://cvemon.intruder.io/cves/CVE-2026-52910
-      published: 2026-12-30T23:17:02Z
+      title: CVE-2026-154741
+      url: https://cvemon.intruder.io/cves/CVE-2026-154741
+      published: 2026-12-31T04:17:02Z
     - blogName: CVE Trending Now
-      title: CVE-2026-155261
-      url: https://cvemon.intruder.io/cves/CVE-2026-155261
-      published: 2026-12-30T23:17:02Z
+      title: CVE-2026-145459
+      url: https://cvemon.intruder.io/cves/CVE-2026-145459
+      published: 2026-12-31T04:17:02Z
     - blogName: CVE Trending Now
-      title: CVE-2026-139968
-      url: https://cvemon.intruder.io/cves/CVE-2026-139968
-      published: 2026-12-30T23:17:02Z
+      title: CVE-2026-142383
+      url: https://cvemon.intruder.io/cves/CVE-2026-142383
+      published: 2026-12-31T04:17:02Z
     - blogName: BleepingComputer
       title: NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography
       url: https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/
